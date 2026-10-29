@@ -16,5 +16,6 @@ Output:
 To run:
 
 ```
-python clean_penal_cases.py [county]_priority_claims.csv penal_code_lookup.xlsx --county [County] --data/data-extracts/data_penalcases results
+python code/02_ingest/02_01_clean_penal_cases.py data/data-extracts/data-extracts-reports/[county]_priority_claims.csv data/data-source/penal_code_lookup.xlsx --county [County] --output-dir data_penalcases
+
 ```
