@@ -8,4 +8,5 @@
   - For counties which contained multiple institutions that referred cases to the county DA office, averaged population estimates were summed across facilities to construct a county-wide estimate of the total prison population. 
 - **County District Attorney FY 2025 & FY 2026 Budget Proposals**: Fiscal year budget proposals were used to estimate each county's DA Office budget. DA Office Budget was used: 
   - If actual FY24-25 expenditures were available (e.g., in FY25-26 county budget proposals), these expenditures were used; 
-  - Otherwise, proposed budgets (in FY24-25 budget proposal reports) were used 
+  - Otherwise, proposed budgets (in FY24-25 budget proposal reports) were used
+- **Penal Code Lookup**: `penal_code_lookup.xlsx`, editorial document mapping unique penal codes to a custom mapping ("Nonviolent Crime," "Institutional Crime," "Violent Crime"). All penal codes were consulted against California's Legislative Information website; charges designated as felonies and as strikes under CA's Three Strikes were designated as violent crimes; charges designated as felonies that could not be designated as strikes were classified as institutional crimes; all other charges were designated as misdemeanors. Charges that could be designated as either a felony or misdemeanor depending on subject background were designated conservatively as felonies. 
