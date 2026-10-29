@@ -1,0 +1,168 @@
+county_case_number,report_id,n_reports,source_file,department,total_claimed_amount,da_hours,criminal_charge_code,criminal_charge_code_raw,date_range,duration_months,max_severity,charge_severities,charge_review_required
+BCK789 / CS325406,SD-104860-p0003-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4501,4501,8/2024 - 11/2024,2.792378449,Violent Crime,Violent Crime,FALSE
+1721110,SD-104860-p0004-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,202.12,1,4501,4501.5,8/2024 - 11/2024,2.23390276,Violent Crime,Violent Crime,FALSE
+1718386,SD-104860-p0005-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,182,182,8/2024 - 11/2024,2.23390276,Institutional Crime,Institutional Crime,FALSE
+1721098,SD-104860-p0006-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,182,PC182,8/2024 - 11/2024,2.726675427,Institutional Crime,Institutional Crime,FALSE
+1729242,"SD-104860-p0007-f1, SD-104860-p0017-f1, SD-104860-p0018-f1",3,"San Diego $104,860_Redacted.pdf",District Attorney,461.76,2,"314, 4502","4502, 314",9/2024 - 11/2024,1.314060447,Institutional Crime,"Institutional Crime, Nonviolent Crime",FALSE
+BCK005/ CS 323291,SD-104860-p0008-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,19453.25,80,187,187,9/2024 - 11/2024,1.609724047,Violent Crime,Violent Crime,FALSE
+1714331,SD-104860-p0009-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,243,243.9,8/2024 - 11/2024,2.792378449,Institutional Crime,Institutional Crime,FALSE
+1718313,SD-104860-p0010-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4502,4502,8/2024 - 11/2024,2.726675427,Institutional Crime,Institutional Crime,FALSE
+1721089,SD-104860-p0011-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4502,4502,8/2024 - 11/2024,2.23390276,Institutional Crime,Institutional Crime,FALSE
+1721122,SD-104860-p0012-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,202.12,1,4573,4573,8/2024 - 11/2024,2.23390276,Institutional Crime,Institutional Crime,FALSE
+1648750 / CS330180,SD-104860-p0013-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,4776.79,32,243,243.9,6/2024 - 11/2024,4.402102497,Institutional Crime,Institutional Crime,FALSE
+1711482,SD-104860-p0014-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4501,4501.1,8/2024 - 11/2024,2.726675427,Violent Crime,Violent Crime,FALSE
+1707874,SD-104860-p0015-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,182,182,8/2024 - 11/2024,2.726675427,Institutional Crime,Institutional Crime,FALSE
+1687197,"SD-104860-p0016-f1, SD-104860-p0026-f1",2,"San Diego $104,860_Redacted.pdf",District Attorney,13428.36,76,187,187,8/2024 - 11/2024,2.726675427,Violent Crime,Violent Crime,FALSE
+1632731 / CS326877,SD-104860-p0019-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,4296.96,19.5,220,220,7/2024 - 11/2024,3.38370565,Violent Crime,Violent Crime,FALSE
+1690739 / CS331546,SD-104860-p0020-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,202.12,1,4502a,4502A,8/2024 - 11/2024,2.792378449,Institutional Crime,Institutional Crime,FALSE
+1711470,SD-104860-p0021-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,182,182,8/2024 - 11/2024,2.726675427,Institutional Crime,Institutional Crime,FALSE
+1707743,SD-104860-p0022-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,314,314,8/2024 - 11/2024,2.792378449,Nonviolent Crime,Nonviolent Crime,FALSE
+1707604,SD-104860-p0023-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,314,314,8/2024 - 11/2024,2.792378449,Nonviolent Crime,Nonviolent Crime,FALSE
+1714318,SD-104860-p0025-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4501,4501,8/2024 - 11/2024,2.792378449,Violent Crime,Violent Crime,FALSE
+1711641,SD-104860-p0027-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,129.82,0.5,4501,4501,8/2024 - 11/2024,2.792378449,Violent Crime,Violent Crime,FALSE
+17226522,SD-104860-p0028-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,202.12,1,4501,4501,9/2024 - 11/2024,1.806833114,Violent Crime,Violent Crime,FALSE
+SDC254781 / ADQ439,SD-104860-p0029-f1,1,"San Diego $104,860_Redacted.pdf",District Attorney,5709.14,29,245a,245(a)(2),7/2024 - 11/2024,3.613666229,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0003-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5256241787,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0004-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,4502,PC4502,1/2025 - 2/2025,0.9526938239,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0005-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0006-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,1.281208936,Institutional Crime,Institutional Crime,FALSE
+SCD237678/ADB691,"SD-123511-p0007-f1, SD-141562-p0020-f1",2,"San Diego $123,511_Redacted.pdf, San Diego $141,562_Redacted.pdf",District Attorney,16042.93,75,211,PC211,1/2025 - 7/2025,5.091984231,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0009-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,93.58,0.25,4573,PC4573.6,3/2025 - 4/2025,0.7884362681,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0010-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,93.58,0.25,4573,PC4573.6,3/2025 - 4/2025,0.7884362681,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0011-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5584756899,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0012-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,4573,PC4573.6,1/2025 - 2/2025,0.9198423127,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0013-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5584756899,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0014-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,251.27,1,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0015-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5584756899,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0016-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,4501,PC4501.5,1/2025 - 2/2025,0.9526938239,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0017-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0018-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,1.281208936,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0019-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5584756899,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0020-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,4501,PC4501.5,1/2025 - 2/2025,0.9526938239,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0021-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,4502,PC4502,1/2025 - 2/2025,0.9198423127,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0022-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0023-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0024-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5256241787,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0025-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,1.281208936,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0026-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,93.58,0.25,4573,PC4573.6,3/2025 - 4/2025,0.7884362681,Institutional Crime,Institutional Crime,FALSE
+SCE364279/MBN142,SD-123511-p0027-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,531.45,2,288,PC288(a),1/2025 - 2/2025,0.9855453351,Violent Crime,Violent Crime,FALSE
+CS333428/BCN552,SD-123511-p0028-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,198.71,0.75,4573,PC4573.6,3/2025 - 4/2025,1.248357424,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0029-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,93.58,0.25,4573,PC4573.6,3/2025 - 4/2025,0.7884362681,Institutional Crime,Institutional Crime,FALSE
+SCD237678/P63608,SD-123511-p0030-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,31120.51,6,187a,PC187(a),1/2025 - 4/2025,3.38370565,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0036-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,223.93,1,4501,PC4501.5,1/2025 - 2/2025,0.9526938239,Violent Crime,Violent Crime,FALSE
+SCD237822/ADB836,SD-123511-p0037-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,4329.82,22.5,211,PC211,1/2025 - 4/2025,3.580814717,Violent Crime,Violent Crime,FALSE
+,SD-123511-p0040-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5256241787,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0041-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,146.15,0.5,4573,PC4573.6,3/2025 - 4/2025,0.5913272011,Institutional Crime,Institutional Crime,FALSE
+,SD-123511-p0042-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,132.48,0.5,314,PC314,1/2025 - 2/2025,0.9198423127,Nonviolent Crime,Nonviolent Crime,FALSE
+CS333430/BCN554,SD-123511-p0043-f1,1,"San Diego $123,511_Redacted.pdf",District Attorney,461.51,2,4573,PC4573.6,3/2025 - 4/2025,0.5256241787,Institutional Crime,Institutional Crime,FALSE
+BCK789/SCS325406,SD-141562-p0005-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,10133.19,48,"69, 4502a","PC4502(a), PC69",4/2025 - 6/2025,1.839684625,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0006-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,251.52,1,644,PC644/187,4/2025 - 5/2025,0.8869908016,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0007-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4501,PC4501.5,5/2025 - 6/2025,0.7555847569,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0008-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573,5/2025 - 6/2025,1.248357424,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0009-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,11364,HS11364,6/2025 - 7/2025,1.346911958,Nonviolent Crime,Nonviolent Crime,FALSE
+BCM946/CS331720,SD-141562-p0010-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,"664, 4500","PC4500, PC664/187",5/2025 - 6/2025,0.4270696452,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0011-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4501,PC4501.5,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+BCN696/CS333764,SD-141562-p0012-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,462.86,2,4502a,PC4502(A),4/2025 - 7/2025,2.23390276,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0013-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4501,PC4501,4/2025 - 5/2025,0.8541392904,Violent Crime,Violent Crime,FALSE
+BCN687/CS333753,SD-141562-p0014-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,391.34,1.75,"4501, 4502a","PC4502(a), 4501.5",4/2025 - 7/2025,2.23390276,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+BCO168/SCS334801,SD-141562-p0015-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,268.13,1,4573,PC4573,4/2025 - 5/2025,0.6898817346,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0016-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,182,PC182/4573,6/2025 - 7/2025,1.41261498,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0017-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4573,PC4573.6,6/2025 - 7/2025,1.346911958,Institutional Crime,Institutional Crime,FALSE
+BCO368/SCS335238,SD-141562-p0018-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,356.65,1.5,"664, 4501, 4501a, 4502a","PC664/187, 4501(a), 4502(a), 4501.5",4/2025 - 5/2025,0.5584756899,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+,SD-141562-p0019-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,"4502, 4573","PC4573.6, 4502",5/2025 - 6/2025,1.149802891,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0023-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,664,PC664/187,6/2025 - 7/2025,0.6898817346,Violent Crime,Violent Crime,FALSE
+SSCE236551/MAI894,SD-141562-p0024-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,16837.42,85,187a,PC187(a),4/2025 - 7/2025,2.759526938,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0028-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4501,PC4501,5/2025 - 6/2025,1.149802891,Violent Crime,Violent Crime,FALSE
+SCD281028/AEM163,SD-141562-p0029-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,6920.03,37,"286c, 286f, 289","PC289(d), PC286(c)(2)(A), PC286(f)",4/2025 - 7/2025,3.219448095,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+,SD-141562-p0030-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4501,PC4501,4/2025 - 5/2025,1.051248357,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0031-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0032-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,664,PC664/187,6/2025 - 7/2025,0.6898817346,Violent Crime,Violent Crime,FALSE
+BCO664/CS335955,SD-141562-p0033-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,258.96,1,4573,PC4573.6,5/2025 - 7/2025,1.905387648,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0034-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,243.4,PC243.4,6/2025 - 7/2025,1.346911958,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0035-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,243.4,PC243.4,6/2025 - 7/2025,1.346911958,Institutional Crime,Institutional Crime,FALSE
+BCO893/CS336402,"SD-141562-p0036-f1, SD-141562-p0092-f1",2,"San Diego $141,562_Redacted.pdf",District Attorney,715.48,3,664,PC664/187,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0037-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.051248357,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0038-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4502,PC4502,5/2025 - 6/2025,0.6898817346,Institutional Crime,Institutional Crime,FALSE
+BCO815/CS336251,SD-141562-p0039-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,4501,PC4501.5,6/2025 - 7/2025,0.9198423127,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0040-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,5/2025 - 6/2025,0.9198423127,Institutional Crime,Institutional Crime,FALSE
+BCO535/CS335623,SD-141562-p0041-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,488.49,2.25,4573,PC4573.6,4/2025 - 7/2025,2.759526938,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0042-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,664,PC664/187,6/2025 - 7/2025,0.6898817346,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0043-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,4501,PC4501.5,6/2025 - 7/2025,1.41261498,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0044-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4573,PC4573,5/2025 - 6/2025,1.149802891,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0045-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,664,PC664/187,6/2025 - 7/2025,0.6898817346,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0046-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4502,PC4502,6/2025 - 7/2025,1.41261498,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0047-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4573,PC4573.6,6/2025 - 7/2025,1.41261498,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0048-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4501,PC4501,4/2025 - 5/2025,1.051248357,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0049-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4501,PC4501.5,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0050-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,182,PC182/4573,6/2025 - 7/2025,1.379763469,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0051-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,392.65,2,311.10,PC311.10,6/2025 - 7/2025,0.8541392904,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0052-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,392.65,2,311.10,PC311.10,6/2025 - 7/2025,0.8541392904,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0053-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4501,PC4501.5,5/2025 - 6/2025,0.7555847569,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0054-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4502,PC4502,5/2025 - 6/2025,1.248357424,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0055-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0056-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,11364,HS11364,6/2025 - 7/2025,1.314060447,Nonviolent Crime,Nonviolent Crime,FALSE
+BCO530/CS335617,SD-141562-p0057-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,277.15,1.25,"664, 4500, 4502a","PC664/187, 4500, 4502(a)",5/2025 - 6/2025,0.6898817346,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+BCM943/CS331714,SD-141562-p0058-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,1149.42,6,4501a,PC4501(a),4/2025 - 6/2025,1.576872536,Violent Crime,Violent Crime,FALSE
+BCO800/CS336212,SD-141562-p0059-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,203.21,0.75,4532,PC4532,6/2025 - 7/2025,0.6898817346,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0060-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4502,PC4502,6/2025 - 7/2025,1.379763469,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0061-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,664,PC664/187,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0062-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.084099869,Institutional Crime,Institutional Crime,FALSE
+BCO890/CS336397,"SD-141562-p0063-f1, SD-141562-p0076-f1",2,"San Diego $141,562_Redacted.pdf",District Attorney,715.48,3,664,PC664/187,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0064-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,664,PC664/187,6/2025 - 7/2025,0.6570302234,Violent Crime,Violent Crime,FALSE
+BCM785/SCS331367,SD-141562-p0065-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,2498,12.5,187a,PC187(a),6/2025 - 7/2025,1.018396846,Violent Crime,Violent Crime,FALSE
+BCO534/CS335621,SD-141562-p0066-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,698.74,3.25,4573,PC4573.6,4/2025 - 7/2025,3.153745072,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0067-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.084099869,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0068-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4501,PC4501.5,5/2025 - 6/2025,1.248357424,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0069-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4502,PC4502,5/2025 - 6/2025,1.248357424,Institutional Crime,Institutional Crime,FALSE
+BCN685/CS333748,SD-141562-p0070-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,475.54,2,"664, 4501, 4501a, 4502a","PC664/187, 4501(a), 4502(a), 4501.5",4/2025 - 7/2025,3.08804205,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+,SD-141562-p0071-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4502,PC4502,5/2025 - 6/2025,0.6898817346,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0072-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4501,PC4501,5/2025 - 6/2025,0.6898817346,Violent Crime,Violent Crime,FALSE
+BCO887/CS336393,SD-141562-p0073-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,4501,PC4501.5,6/2025 - 7/2025,0.6570302234,Violent Crime,Violent Crime,FALSE
+BCO538/CS335626,SD-141562-p0074-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,488.49,2.25,4502a,PC4502(a),4/2025 - 7/2025,3.153745072,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0075-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4502,PC4502,5/2025 - 6/2025,1.281208936,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0077-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5/4502,6/2025 - 7/2025,1.281208936,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0078-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4573,PC4573,5/2025 - 6/2025,1.182654402,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0079-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,"4502, 4573","PC4573.6, 4502",5/2025 - 6/2025,1.182654402,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0080-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.5913272011,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0081-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.051248357,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0082-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4501,PC4501.5,6/2025 - 7/2025,0.5913272011,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0083-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,153.83,0.5,4501,PC4501.5,6/2025 - 7/2025,0.5584756899,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0084-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.5913272011,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0085-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,1.379763469,Violent Crime,Violent Crime,FALSE
+BCN552/SCS333428,SD-141562-p0086-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,251.52,1,4573,PC4573.6,4/2025 - 5/2025,0.8869908016,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0087-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.5913272011,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0088-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,251.52,1,4502,PC4502,5/2025 - 6/2025,0.9526938239,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0089-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,664,PC664/187,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0090-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573,5/2025 - 6/2025,0.9526938239,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0091-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,93.83,0.25,4573,PC4573,5/2025 - 6/2025,1.182654402,Institutional Crime,Institutional Crime,FALSE
+BCN695/CS333763,SD-141562-p0093-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,356.65,1.5,"69, 243, 4501, 4502",P,4/2025 - 6/2025,1.609724047,Violent Crime,"Violent Crime, Institutional Crime",FALSE
+BCN686/CS333750,SD-141562-p0094-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,356.65,1.5,4501,PC4501.5,4/2025 - 6/2025,1.609724047,Violent Crime,Violent Crime,FALSE
+SCD113815/HC25943,SD-141562-p0095-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,6843.7,10,187a,PC187(a),5/2025 - 7/2025,2.168199737,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0100-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.084099869,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0101-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,314,PC314,5/2025 - 6/2025,1.281208936,Nonviolent Crime,Nonviolent Crime,FALSE
+BCO592/CS335748,SD-141562-p0102-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,567.99,2.5,4501,PC4501.5,5/2025 - 7/2025,2.266754271,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0103-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,147.48,0.5,4501,PC4501.5,6/2025 - 7/2025,0.6241787122,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0104-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,94.92,0.25,4573,PC4573.6,6/2025 - 7/2025,1.314060447,Institutional Crime,Institutional Crime,FALSE
+,SD-141562-p0105-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4573,PC4573.6,4/2025 - 5/2025,1.084099869,Institutional Crime,Institutional Crime,FALSE
+BCN554/CS333430,SD-141562-p0106-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,357.74,1.5,"4501, 4501b","PC4501.5, 4501(b)",6/2025 - 7/2025,1.11695138,Violent Crime,Violent Crime,FALSE
+,SD-141562-p0107-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,146.4,0.5,4501,PC4501,4/2025 - 5/2025,1.084099869,Violent Crime,Violent Crime,FALSE
+BCO891/CS336400,SD-141562-p0108-f1,1,"San Diego $141,562_Redacted.pdf",District Attorney,252.61,1,664,PC664/187,6/2025 - 7/2025,0.5913272011,Violent Crime,Violent Crime,FALSE
+SCS325406 / BCK789 PC,SD-85199-p0003-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,429.37,2,4501,4501,10/2024 - 1/2025,3.679369251,Violent Crime,Violent Crime,FALSE
+SCS332768 / BCN300 PC,SD-85199-p0004-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,233.29,1,4573,4573,10/2024 - 1/2025,3.515111695,Institutional Crime,Institutional Crime,FALSE
+SCS330305 / BCM496 PC,"SD-85199-p0005-f1, SD-85199-p0016-f1",2,"San Diego $85,199_Redacted.pdf",District Attorney,959.46,5.5,664,"664/187, 664-187",10/2024 - 1/2025,3.712220762,Violent Crime,Violent Crime,FALSE
+CS332921 / BCN368 PC,SD-85199-p0006-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,229.66,1,4501,4501.5,10/2024 - 1/2025,2.890932983,Violent Crime,Violent Crime,FALSE
+CS331720 / BCM946 PC,SD-85199-p0007-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,273.28,1,4500,4500,10/2024 - 1/2025,3.219448095,Violent Crime,Violent Crime,FALSE
+CS327137 / BCL413 PC,SD-85199-p0008-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,467.44,2.5,4502,4502,10/2024 - 1/2025,3.252299606,Institutional Crime,Institutional Crime,FALSE
+SCS327133 / BCL411 PC,SD-85199-p0009-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,117.16,0.5,4501,4501,12/2024 - 1/2025,1.609724047,Violent Crime,Violent Crime,FALSE
+SCS332769 / BCN301 PC,SD-85199-p0010-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,474.89,2.5,4573,4573,11/2024 - 1/2025,2.201051248,Institutional Crime,Institutional Crime,FALSE
+SCS330630 / BCM567 PC,SD-85199-p0011-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,1552.65,9,664,664-187,10/2024 - 1/2025,3.120893561,Violent Crime,Violent Crime,FALSE
+CS332768 / BCN300 PC,SD-85199-p0012-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,345.79,1.5,4573,4573,10/2024 - 1/2025,3.547963206,Institutional Crime,Institutional Crime,FALSE
+SCD237678 / ADB691 PC,SD-85199-p0013-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,8041.83,43,211,211,11/2024 - 1/2025,2.660972405,Violent Crime,Violent Crime,FALSE
+CS331111/BCM695 PC,SD-85199-p0014-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,110.79,0.5,4573,4573,10/2024 - 1/2025,3.38370565,Institutional Crime,Institutional Crime,FALSE
+SCS327138 / BCL414 PC,SD-85199-p0015-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,3877.83,24,311.11a,311.11(A),10/2024 - 1/2025,3.38370565,Institutional Crime,Institutional Crime,FALSE
+CS332100 / BCN087 PC,SD-85199-p0017-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,548.93,3,4573,4573,10/2024 - 1/2025,3.285151117,Institutional Crime,Institutional Crime,FALSE
+SCS332767 / BCN299 PC,SD-85199-p0018-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,237.11,1,4502a,4502A,10/2024 - 1/2025,3.679369251,Institutional Crime,Institutional Crime,FALSE
+SCS331544 / BCM867 PC,SD-85199-p0019-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,820.8,4.5,4573,4573,10/2024 - 1/2025,3.777923784,Institutional Crime,Institutional Crime,FALSE
+SCS333108 / BCN439 PC,SD-85199-p0020-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,287.37,1.5,4502a,4502A,10/2024 - 1/2025,3.022339028,Institutional Crime,Institutional Crime,FALSE
+SCS326877 / BCL309 PC,SD-85199-p0021-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,5963.69,25.5,261,261(1),10/2024 - 1/2025,3.909329829,Violent Crime,Violent Crime,FALSE
+SDC254781 / ADQ439 PC,SD-85199-p0022-f1,1,"San Diego $85,199_Redacted.pdf",District Attorney,9283.8,44,245a,245(a)(2),10/2024 - 1/2025,3.679369251,Violent Crime,Violent Crime,FALSE
