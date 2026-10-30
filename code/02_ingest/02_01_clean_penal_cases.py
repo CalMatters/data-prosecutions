@@ -9,6 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 import re
 import warnings
+from difflib import SequenceMatcher
 
 import pandas as pd
 
@@ -155,7 +156,7 @@ def build_classifier(lookup):
             "charge_severities": ", ".join(sorted(categories, key=RANK.get, reverse=True)),
             "n_unique_charges": len(underlying),
             "unmatched_charge_codes": unique_join(unknown, "; "),
-            "charge_review_required": bool(unknown) or not categories,
+            "charge_review_required": bool(unknown) and known_max != "Violent Crime" if categories else bool(unknown),
         }
     return classify
 
@@ -179,7 +180,7 @@ def claim_periods(frame):
     return month.combine_first(start), (month + pd.offsets.MonthEnd(0)).combine_first(end)
 
 
-def clean_cases(frame, lookup, county=None, *, keep_investigation=False):
+def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include_diagnostics=False):
     """Return (all_period_cases, FY2425_cases); never modify the input frame.
 
     FY output is regrouped from claims wholly within FY, not lifetime case sums.
@@ -258,7 +259,123 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=False):
     if uncertain.any():
         warnings.warn(f"{uncertain.sum()} claims have missing/invalid dates or cross an FY boundary; excluded from FY output.", stacklevel=2)
     fy_cases = aggregate(x.loc[in_fy]).reindex(columns=all_cases.columns)
-    return all_cases, fy_cases
+    if include_diagnostics:
+        return all_cases, fy_cases
+    return narrow_cases(all_cases), narrow_cases(fy_cases)
+
+
+HIDDEN_COLUMNS = [
+    "date_review", "date_review_required", "subject_name_conflict",
+    "recognized_charge_families", "underlying_charge_codes", "modifier_codes",
+    "known_substantive_max_severity", "charge_severities", "n_unique_charges",
+    "unmatched_charge_codes", "charge_review_required",
+]
+
+
+def narrow_cases(frame):
+    result = frame.drop(columns=HIDDEN_COLUMNS, errors="ignore").copy()
+    # This is a list of cleaned citations, not the removed numeric charge count.
+    result = result.rename(columns={"criminal_charge_code": "unique_charges"})
+    return result
+
+
+def make_review_table(cases, lookup, claims, corrections=None):
+    """One row per unresolved nonviolent case; suggestions never alter main CSVs.
+
+    Optional report-level PDF corrections take precedence over spelling proposals.
+    Corrected severity is explicitly labeled provisional when any guess is used.
+    """
+    classify = build_classifier(lookup)
+    source = claims.copy()
+    if "report_id" not in source:
+        source["report_id"] = [f"source_row_{i + 1}" for i in range(len(source))]
+    source = source.set_index("report_id")
+    reviewed = pd.DataFrame()
+    if corrections is not None:
+        required = {"report_id", "criminal_charge_code", "verified_charge_codes"}
+        if not required.issubset(corrections) or not corrections.report_id.is_unique:
+            raise ValueError("Corrections require unique report_id, criminal_charge_code, verified_charge_codes")
+        reviewed = corrections.set_index("report_id")
+    candidates = set()
+    for _, row in lookup.iterrows():
+        tokens = split_codes(row["Penal Code Number"])
+        if len(tokens) > 1 and row["Coarse Charge Ranking"] == "Violent Crime":
+            continue
+        for token in tokens:
+            assessment = classify([token])
+            if not assessment["unmatched_charge_codes"]:
+                candidates.update(split_codes(assessment["recognized_charge_families"]))
+    candidates = sorted(candidates)
+
+    def suggest(token):
+        parsed = parse_code(token)
+        if parsed is None:
+            return None
+        namespace, section, subs = parsed
+        # Compare only like namespaces and decimal structures; tied candidates
+        # remain unresolved instead of being selected by lookup row order.
+        scores = []
+        for candidate in candidates:
+            ns, number, parts = parse_code(candidate)
+            if namespace and namespace != ns or ("." in section) != ("." in number):
+                continue
+            if subs != parts or section == number:
+                continue
+            scores.append((SequenceMatcher(None, section, number).ratio(), candidate))
+        scores.sort(reverse=True)
+        if scores and scores[0][0] >= 0.8 and (len(scores) == 1 or scores[0][0] > scores[1][0]):
+            return scores[0][1]
+        return None
+
+    selected = cases.loc[cases["charge_review_required"] & cases["max_severity"].ne("Violent Crime").fillna(True)]
+    result = narrow_cases(selected).drop(columns=["criminal_charge_code_raw"], errors="ignore")
+    extra = []
+    for _, row in selected.iterrows():
+        values, notes, methods = [], [], set()
+        for report_id in str(row["report_id"]).split(", "):
+            if report_id not in source.index:
+                raise ValueError(f"Missing original report: {report_id}")
+            raw = source.at[report_id, "criminal_charge_code"]
+            value = raw
+            if report_id in reviewed.index:
+                correction = reviewed.loc[report_id]
+                if str(raw) != str(correction["criminal_charge_code"]):
+                    raise ValueError(f"Stale PDF correction for {report_id}")
+                if pd.notna(correction.verified_charge_codes) and str(correction.verified_charge_codes).strip():
+                    value = correction.verified_charge_codes
+                    methods.add("PDF-reviewed transcription")
+                    notes.append(f"{report_id}: {raw} -> {value} [PDF-reviewed]")
+            tokens = split_codes(value)
+            replacements = []
+            for token in tokens:
+                if classify([token])["unmatched_charge_codes"]:
+                    proposed = suggest(token)
+                    if proposed:
+                        methods.add("likely OCR misreading (unverified suggestion)")
+                        notes.append(f"{token} -> {proposed} [unverified suggestion]")
+                        token = proposed
+                    else:
+                        methods.add("unresolved: OCR, lookup gap, or subsection ambiguity")
+                replacements.append(token)
+            values.append("; ".join(replacements) if tokens else pd.NA)
+            if not tokens:
+                methods.add("missing charge text")
+        updated = classify(values)
+        guessed = any("unverified" in method for method in methods)
+        extra.append({
+            "criminal_charge_code": row["criminal_charge_code_raw"],
+            "error_type": "; ".join(sorted(methods)),
+            "corrected_code": unique_join(values, "; ") if notes else pd.NA,
+            "corrected_max_severity": updated["max_severity"],
+            "charge_severities": updated["charge_severities"],
+            "correction_status": "unverified suggestion" if guessed else "still unresolved" if updated["unmatched_charge_codes"] or pd.isna(updated["max_severity"]) else "mapped after PDF review",
+            "remaining_unmatched_codes": updated["unmatched_charge_codes"],
+            "correction_notes": " | ".join(dict.fromkeys(notes)),
+        })
+    columns = ["criminal_charge_code", "error_type", "corrected_code", "corrected_max_severity", "charge_severities", "correction_status", "remaining_unmatched_codes", "correction_notes"]
+    for col in columns:
+        result[col] = [item[col] for item in extra]
+    return result
 
 
 def read_table(path, sheet=0):
@@ -279,20 +396,25 @@ def main():
     parser.add_argument("--lookup-sheet", default=0)
     parser.add_argument("--output-dir", type=Path, default=Path("cleaned_cases"))
     parser.add_argument("--keep-investigation", action="store_true")
+    parser.add_argument("--corrections", type=Path, help="Optional report-specific PDF review CSV for the review output only.")
     args = parser.parse_args()
+    claims, lookup = read_table(args.input, args.sheet), read_table(args.lookup, args.lookup_sheet)
     all_cases, fy_cases = clean_cases(
-        read_table(args.input, args.sheet), read_table(args.lookup, args.lookup_sheet),
-        args.county, keep_investigation=args.keep_investigation)
+        claims, lookup, args.county, keep_investigation=args.keep_investigation, include_diagnostics=True)
     if all_cases.empty:
         raise ValueError("No eligible claim rows remain; no output files written.")
     slug = re.sub(r"[^a-z0-9]+", "_", all_cases["county"].iloc[0].lower()).strip("_")
     if not slug:
         raise ValueError("County name must contain at least one letter or digit.")
+    review = make_review_table(all_cases, lookup, claims, read_table(args.corrections) if args.corrections else None)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for suffix, result in [("all", all_cases), ("2425", fy_cases)]:
         path = args.output_dir / f"{slug}_penalcases_{suffix}.csv"
-        result.to_csv(path, index=False, date_format="%Y-%m-%d")
+        narrow_cases(result).to_csv(path, index=False, date_format="%Y-%m-%d")
         print(f"{path}: {len(result)} cases; {int(result['charge_review_required'].sum())} require charge review")
+    path = args.output_dir / f"{slug}_no_penalmatch.csv"
+    review.to_csv(path, index=False, date_format="%Y-%m-%d")
+    print(f"{path}: {len(review)} nonviolent/unknown cases with unresolved charges; suggestions not applied to main outputs")
 
 
 if __name__ == "__main__":
