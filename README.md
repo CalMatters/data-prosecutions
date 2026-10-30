@@ -1,14 +1,31 @@
-# Prosecution for Profit, Data 
+# Prosecution for Profit, Data & Methodology 
 
 CalMatters reached out to 19 counties in California that currently contain at least one of 31 state prisons. State law (Penal Code 4750) stipulates that counties are entitled to reimbursements for expenses incurred while charging these cases against prisoners. Of the 19 counties with state prisons, 11 that responded to CalMatters' inquiries; 7 counties provided some form of PC4750 1A forms (which provide line-item records of incurred costs); among these, 5 counties provided forms disclosing expenses identifiable at the case level (e.g., contained un-redacted County Case Numbers). 
 
-## Methodology 
+## Data Sources 
 
 These records were generally provided as PDFs of manually scanned paper documents. CalMatters built custom scripts to convert each document into a uniform tabular format, and focused specifically on extracting the county case number (e.g., unique identifiers assigned to each case that a given DA's office took on); the amount of reimbursements incurred for that case; the amount of time a case was open for; and the number of hours that a District Attorney's office contributed to each case, differentiated by staff type (e.g., prosecutorial roles like the District Attorney or Deputy District Attorney; investigative roles, like Investigator; or secretarial roles). 
 
 CalMatters applied a three-step processing approach to convert the underlying documents into digital tabular records: a) by rasterizing individual PDFs and attaching a scannable text layer to rasterized images via OCR, b) using a flexible regex matching process to extract text, and then c) organizing recognized text into a common tabular format. 
 
-## County Metadata 
+## Quick start
+### Run the pipeline
+
+After required inputs are in place under `./inputs/` (see above), run stages in order or use the combined recipe:
+
+
+| Step                 | Command                          | 
+| -------------------- | -------------------------------- | 
+| Extract data from PDFs | `01_ocr_county_folder.py`, `02_extract4750_from_county_1A.py`, `03_fact_check4750.py`| 
+| FY24-25 data case-by-case  | `02_01_clean_penal_cases.py` |
+| Individual County Statistics | `TKTK`     | 
+| Comparative Statics        | `TKTK`          | 
+| Analysis exports     | `TKTK` | 
+| Full sequence        | `TKTK`         | 
+
+## Data Coverage 
+
+### County Metadata 
 
 The extent of data provided varies county to county. Some counties redacted subject information, as well as county case numbers assigned to unique cases. Under these circumstances, CalMatters could not verify the exact number of cases that elapsed during a given time period, and could only estimate an upper bound on the number of cases elapsed (as the number of unique reimbursements filed exceed the number of unique open cases).
 
@@ -72,7 +89,7 @@ Some counties also provided additional information on case status that others di
   </tbody>
 </table>
 
-## Data Dictionary
+### Data Dictionary
 Each observation represents one case.
 
 
@@ -146,6 +163,19 @@ Each observation represents one case.
       <tr>
   </tbody>
 </table>
+
+## Quick start
+
+### Setup (first time running)
+
+1. **Install uv** (if not already installed):
+  ```bash
+  brew install uv
+  ```
+2. **Install dependencies**:
+  ```bash
+  uv 
+
 
 ## Examples of Use
 
