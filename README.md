@@ -175,7 +175,7 @@ Each observation represents one case.
 2. **Install dependencies**:
   ```bash
   uv 
-
+  ```
 
 ## Examples of Use
 
