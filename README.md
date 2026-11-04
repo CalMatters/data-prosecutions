@@ -168,13 +168,13 @@ Each observation represents one case.
 
 ### Setup (first time running)
 
-1. **Install uv** (if not already installed):
+Clone into this repository and run:
+
+1. **Install dependencies** (if not already installed):
   ```bash
-  brew install uv
-  ```
-2. **Install dependencies**:
-  ```bash
-  uv 
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
   ```
 
 ## Examples of Use
