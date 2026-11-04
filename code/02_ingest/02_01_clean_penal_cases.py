@@ -143,6 +143,10 @@ def build_classifier(lookup):
                 else:
                     underlying.add(code)
                     categories.add(category)
+        # Investigation is a status, not an additional unknown offense, when
+        # another substantive charge in this grouped case is recognized.
+        if categories:
+            unknown = [token for token in unknown if not re.match(r"^UNDER\s+INVESTIGATION\b", token, re.I)]
         known_max = max(categories, key=RANK.get) if categories else pd.NA
         # A partial low-severity match is not a confirmed case maximum.
         maximum = known_max if categories and (not unknown or known_max == "Violent Crime") else pd.NA
