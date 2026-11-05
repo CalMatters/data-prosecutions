@@ -31,9 +31,9 @@ Depending on the county, downstream patches are applied on a county-level basis 
 python code/02_ingest_02_02_clean_penal_cases_Amador.py
   data/data-extracts/data_penalcases/amador_penalcases_all.csv #previous output for all cases 
   data/data-extracts/data_penalcases/amador_penalcases_2425.csv #previous output for FY24-25 cases
-  --claims data/data-extracts/data-extracts-reports/Amador_priority_claims.csv \ #input claim data 
+  --claims data/data-extracts/data-extracts-reports/Amador_priority_claims.csv \ #Amador only; insert input claim data 
   --lookup data/data-source/penal_code_lookup.xlsx \  #reference penal code severity assignment table
-  --reviews code/02_ingest/02_02_AMADOR_manualreview.csv \ #reference a manual review table to patch unrecognized codes
+  --reviews code/02_ingest/02_02_AMADOR_manualreview.csv \ #Amador only; reference a manual review table to patch unrecognized codes
   --output-dir data/data-extracts/data_penalcases
 ```
 This produces an auditable overview of the df (with raw penal code columns as well as the recognized charges they were mapped to). If you are interested in inspecting or reproducing penal charges, the  output of this command (`python code/02_ingest_02_02...`) is the file to inspect. For a reference file on choices behind the process of recognizing penal charges, refer to the 02_Amador_README in this repository. 
