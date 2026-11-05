@@ -36,7 +36,9 @@ python code/02_ingest_02_02_clean_penal_cases_Amador.py
   --reviews code/02_ingest/02_02_AMADOR_manualreview.csv \ #reference a manual review table to patch unrecognized codes
   --output-dir data/data-extracts/data_penalcases
 ```
-This produces an auditable overview of the df (with raw penal code columns as well as the recognized charges they were mapped to). For a cleaned version that matches data in `data/data-extracts/data_penalcases`, run:
+This produces an auditable overview of the df (with raw penal code columns as well as the recognized charges they were mapped to). If you are interested in inspecting or reproducing penal charges, the  output of this command (`python code/02_ingest_02_02...`) is the file to inspect. For a reference file on choices behind the process of recognizing penal charges, refer to the 02_Amador_README in this repository. 
+
+For a cleaned version that matches data in `data/data-extracts/data_penalcases`, run:
 
 ```
 python code/02_ingest/02_03_trunc_penal_cases_Amador.py \
