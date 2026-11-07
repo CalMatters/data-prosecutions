@@ -1,0 +1,7 @@
+tests/
+[[]priv[]] tests/
+pipeline_audit*/
+__pycache__/
+
+*.py[cod]
+.DS_Store

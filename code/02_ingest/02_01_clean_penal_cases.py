@@ -187,8 +187,9 @@ def claim_periods(frame):
 def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include_diagnostics=False):
     """Return (all_period_cases, FY2425_cases); never modify the input frame.
 
-    FY output is regrouped from claims wholly within FY, not lifetime case sums.
-    Missing dates and boundary-straddling claims stay in all-period output only.
+    FY output is regrouped from forms overlapping FY, not lifetime case sums.
+    Include each overlapping form's full amount without prorating or clipping dates.
+    Missing/invalid dates stay in all-period output only.
     """
     x = frame.copy().reset_index(drop=True)
     x.columns = x.columns.str.strip()
@@ -257,11 +258,11 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include
         return pd.DataFrame(rows)
 
     all_cases = aggregate(x)
-    in_fy = ~x["date_review_required"] & x["_start"].ge(FY_START) & x["_end"].le(FY_END)
-    uncertain = x["date_review_required"] | (
-        x["_start"].le(FY_END) & x["_end"].ge(FY_START) & ~in_fy)
+    # Select individual forms before grouping, including either FY boundary.
+    in_fy = ~x["date_review_required"] & x["_start"].le(FY_END) & x["_end"].ge(FY_START)
+    uncertain = x["date_review_required"]
     if uncertain.any():
-        warnings.warn(f"{uncertain.sum()} claims have missing/invalid dates or cross an FY boundary; excluded from FY output.", stacklevel=2)
+        warnings.warn(f"{uncertain.sum()} claims have missing/invalid dates; excluded from FY output.", stacklevel=2)
     fy_cases = aggregate(x.loc[in_fy]).reindex(columns=all_cases.columns)
     if include_diagnostics:
         return all_cases, fy_cases

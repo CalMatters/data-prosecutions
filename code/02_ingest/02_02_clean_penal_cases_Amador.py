@@ -274,7 +274,7 @@ def apply_amador_corrections(all_cases, fy_cases, claims, lookup, reviews, *, al
         return value, has_review, used_provisional, audit
 
     starts, ends = claim_periods(source.reset_index(drop=True))
-    fy_ids = set(source.index[(starts.ge(FY_START) & ends.le(FY_END) & ends.ge(starts)).to_numpy()])
+    fy_ids = set(source.index[(starts.le(FY_END) & ends.ge(FY_START) & ends.ge(starts)).to_numpy()])
 
     def patch(frame, fiscal=False):
         required = {"case_id", "county", "report_id", "n_reports", "criminal_charge_code_raw"}

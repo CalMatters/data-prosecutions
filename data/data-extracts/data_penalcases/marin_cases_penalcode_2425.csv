@@ -1,0 +1,95 @@
+county_case_number,report_id,subject_name,total_claimed_amount,da_hours,criminal_charge_code,case_status,start_date,end_date,date_range,max_severity,charge_severities
+,Marin_03_p004,,158.7,0.5,PC 4574,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN86171,"Marin_03_p005, Marin_03_p006, Marin_03_p007, Marin_03_p008, Marin_03_p009, Marin_03_p010, Marin_03_p011, Marin_03_p012, Marin_03_p013, Marin_03_p014",,1374.2399999999998,5.0,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN86112,Marin_03_p015,,181.0,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN86082,Marin_03_p016,,181.0,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN85945,"Marin_03_p017, Marin_03_p018",,362.0,1.0,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN85969,Marin_03_p019,,181.0,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN91565,Marin_03_p020,,128.94,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN91367,Marin_03_p021,,181.0,0.5,PC 243,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN92108,Marin_03_p022,,128.94,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN93131,Marin_03_p023,,143.08,0.5,PC 314,,2024-10-01,2024-12-31,10/2024 - 12/2024,Nonviolent Crime,Nonviolent Crime
+SQILN89783,Marin_03_p024,,195.13,0.5,PC 4501.5,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN91743,Marin_03_p025,,128.94,0.5,PC 4573.6,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN96067,Marin_03_p026,,128.94,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN96159,"Marin_03_p027, Marin_03_p028",,257.88,1.0,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN92667,Marin_03_p029,,195.13,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN91815,Marin_03_p030,,195.13,0.5,PC 314,,2024-10-01,2024-12-31,10/2024 - 12/2024,Nonviolent Crime,Nonviolent Crime
+SQILN95452,Marin_03_p031,,195.13,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN93458,Marin_03_p032,,128.94,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN93465,"Marin_03_p033, Marin_03_p034",,259.81,1.0,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN89741,Marin_03_p035,,212.54,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN90531,Marin_03_p036,,182.93,0.5,PC 71,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN89943,Marin_03_p037,,182.93,0.5,PC 4573,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN87094,Marin_03_p038,,130.87,0.5,PC 4573,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN88738,Marin_03_p039,,182.93,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN83738,Marin_03_p040,,130.87,0.5,PC 243,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN88852,Marin_03_p041,,182.93,0.5,PC 4573,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN88756,Marin_03_p042,,182.93,0.5,PC 4573,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN88899,Marin_03_p043,,130.87,0.5,PC 243,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN89421,Marin_03_p044,,182.93,0.5,"PC 242, PC 243",,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,"Institutional Crime, Nonviolent Crime"
+SQILN89463,Marin_03_p045,,182.93,0.5,PC 4501,,2024-10-01,2024-12-31,10/2024 - 12/2024,Violent Crime,Violent Crime
+SQILN86267,Marin_03_p046,,259.96,1.0,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN89537,Marin_03_p047,,130.87,0.5,PC 71,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN82244,Marin_03_p048,,130.87,0.5,PC 71,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN89979,Marin_03_p049,,130.87,0.5,PC 261,,2024-10-01,2024-12-31,10/2024 - 12/2024,Violent Crime,Violent Crime
+SQILN88377,Marin_03_p050,,205.23,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN88334,Marin_03_p051,,182.93,0.5,PC 245,,2024-10-01,2024-12-31,10/2024 - 12/2024,Violent Crime,Violent Crime
+SQILN87125,Marin_03_p052,,182.93,0.5,PC 4502,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN87159,Marin_03_p053,,182.93,0.5,PC 4573,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN87526,Marin_03_p054,,182.93,0.5,PC 71,,2024-10-01,2024-12-31,10/2024 - 12/2024,Institutional Crime,Institutional Crime
+SQILN95794,Marin_04_p002,,258.02,1.0,PC 243,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN00705,Marin_04_p003,,167.44,0.75,PC 243,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN00702,Marin_04_p004,,167.44,0.75,PC 4501,,2025-04-01,2025-06-30,4/2025 - 6/2025,Violent Crime,Violent Crime
+SQILN87246,Marin_04_p005,,68.12,0.25,PC 4501,,2025-04-01,2025-06-30,4/2025 - 6/2025,Violent Crime,Violent Crime
+SQILN102659,Marin_04_p006,,68.12,0.25,PC 4501,,2025-04-01,2025-06-30,4/2025 - 6/2025,Violent Crime,Violent Crime
+SQILN101452,Marin_04_p007,,81.67,,PC 4502,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN98386,"Marin_04_p008, Marin_04_p009",,136.24,0.5,PC 4573,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN102672,Marin_04_p010,,158.7,0.5,PC 245,,2025-04-01,2025-06-30,4/2025 - 6/2025,Violent Crime,Violent Crime
+,Marin_04_p011,,68.12,0.25,PC 245,,2025-04-01,2025-06-30,4/2025 - 6/2025,Violent Crime,Violent Crime
+SQILN107491,Marin_04_p012,,181.95,0.5,PC 4502,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN106444,"Marin_04_p013, Marin_04_p014, Marin_04_p015",,389.66999999999996,1.5,PC 4502,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+NSQ09925C,Marin_04_p016,,120.18,0.25,PC 4570,,2025-04-01,2025-06-30,4/2025 - 6/2025,Nonviolent Crime,Nonviolent Crime
+SQILN04030,Marin_04_p017,,181.95,0.5,PC 4573,,2025-04-01,2025-06-30,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SQILN103441,Marin_04_p018,,68.12,0.25,PC 314,,2025-04-01,2025-06-30,4/2025 - 6/2025,Nonviolent Crime,Nonviolent Crime
+,Marin_09_p003,,249.87,1.0,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p004,,120.18,0.25,PC 4501,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p005,,188.31,0.5,PC 245,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p006,,149.79,0.25,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p007,,128.93,0.5,PC 4573,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p008,,128.93,0.5,PC 4573,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p009,,128.93,0.5,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p010,,128.93,0.5,PC 4501,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p011,,204.24,0.5,PC 314,,2025-01-01,2025-03-31,1/2025 - 3/2025,Nonviolent Crime,Nonviolent Crime
+,Marin_09_p012,,210.6,0.5,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p013,,152.18,0.5,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p014,,94.1,0.25,PC 76,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p015,,120.18,0.25,PC 4501,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p016,,120.18,0.25,PC 4501,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p017,,120.18,0.25,PC 4530,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p018,,120.18,0.25,PC 243,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p019,,120.18,0.25,PC 4501,,2025-01-01,2025-03-31,1/2025 - 3/2025,Violent Crime,Violent Crime
+,Marin_09_p020,,146.16,0.25,PC 314,,2025-01-01,2025-03-31,1/2025 - 3/2025,Nonviolent Crime,Nonviolent Crime
+,Marin_09_p021,,184.67,0.5,PC 314,,2025-01-01,2025-03-31,1/2025 - 3/2025,Nonviolent Crime,Nonviolent Crime
+,Marin_09_p022,,146.16,0.25,PC 4502,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p023,,146.16,0.25,PC 4573,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_09_p024,,214.28,0.5,PC 4573,,2025-01-01,2025-03-31,1/2025 - 3/2025,Institutional Crime,Institutional Crime
+,Marin_11_p003,,128.94,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p004,,181.0,0.5,PC 4573.5,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p005,,181.0,0.5,PC 4573,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p006,,128.94,0.5,PC 4573,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p007,,128.94,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p008,,153.17,0.5,PC 4501.5,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p009,,128.94,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p010,,128.94,0.5,PC 4573.6,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p011,,172.84,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p012,,120.78,0.5,PC 4573,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p013,,172.84,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p014,,172.84,0.5,PC 4501.5,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p015,,182.93,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p016,,182.93,0.5,PC 314,,2024-07-01,2024-09-30,7/2024 - 9/2024,Nonviolent Crime,Nonviolent Crime
+,Marin_11_p017,,182.93,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p018,,130.87,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p019,,130.87,0.5,PC 4502,,2024-07-01,2024-09-30,7/2024 - 9/2024,Institutional Crime,Institutional Crime
+,Marin_11_p020,,181.0,0.5,PC 245,,2024-07-01,2024-09-30,7/2024 - 9/2024,Violent Crime,Violent Crime
+,Marin_11_p021,,128.94,0.5,PC 314,,2024-07-01,2024-09-30,7/2024 - 9/2024,Nonviolent Crime,Nonviolent Crime
