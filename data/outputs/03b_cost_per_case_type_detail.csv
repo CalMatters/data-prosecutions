@@ -1,0 +1,31 @@
+county,charge_group,n_cases,n_with_value,median_claimed_amount,suppressed,display_value
+Amador,Low-level non-assault,45,45,637.76,False,637.76
+Amador,Prison drugs/contraband,50,50,499.595,False,499.595
+Amador,Weapon possession,84,84,611.15,False,611.15
+Amador,"Battery, including gassing",154,154,580.315,False,580.315
+Amador,Aggravated assault / serious or violent felonies,132,132,746.765,False,746.765
+Madera,Low-level non-assault,23,23,122.0,False,122.0
+Madera,Prison drugs/contraband,330,330,1092.5,False,1092.5
+Madera,Weapon possession,59,59,405.0,False,405.0
+Madera,"Battery, including gassing",348,348,285.0,False,285.0
+Madera,Aggravated assault / serious or violent felonies,157,157,727.0,False,727.0
+Marin,Low-level non-assault,9,9,146.16,True,
+Marin,Prison drugs/contraband,17,17,146.16,False,146.16
+Marin,Weapon possession,36,36,181.0,False,181.0
+Marin,"Battery, including gassing",10,10,170.14,False,170.14
+Marin,Aggravated assault / serious or violent felonies,15,15,128.93,False,128.93
+Monterey,Low-level non-assault,40,40,75.18,False,75.18
+Monterey,Prison drugs/contraband,323,323,80.52,False,80.52
+Monterey,Weapon possession,330,330,87.22,False,87.22
+Monterey,"Battery, including gassing",205,205,94.02,False,94.02
+Monterey,Aggravated assault / serious or violent felonies,170,170,207.755,False,207.755
+San Bernardino,Low-level non-assault,6,6,356.5,True,
+San Bernardino,Prison drugs/contraband,4,4,510.0,True,
+San Bernardino,Weapon possession,2,2,543.0,True,
+San Bernardino,"Battery, including gassing",11,11,739.0,False,739.0
+San Bernardino,Aggravated assault / serious or violent felonies,12,12,2511.5,False,2511.5
+San Diego,Low-level non-assault,6,6,129.82,True,
+San Diego,Prison drugs/contraband,52,52,146.15,False,146.15
+San Diego,Weapon possession,22,22,131.14999999999998,False,131.14999999999998
+San Diego,"Battery, including gassing",30,30,147.48,False,147.48
+San Diego,Aggravated assault / serious or violent felonies,46,46,316.9,False,316.9
