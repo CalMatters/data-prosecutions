@@ -1,4 +1,4 @@
-"""Case rows per 1,000 prisoners; FY forms were selected before case grouping.
+"""Active WBC case rows per 1,000 prisoners; forms selected before grouping.
 
 Also supplies the common case loader to the other numbered analysis scripts.
 Missing case numbers remain separate upstream proxy cases, not unique people.
@@ -16,18 +16,21 @@ COUNTIES = list(BASE["CASE_FILES"])
 SOURCES = dict(zip(COUNTIES, ["Amador", "Madera", "marin", "monterey", "SB", "sandiego"]))
 
 
-def arguments(description, output):
+def arguments(description, output, *, wbc=False):
     parser = argparse.ArgumentParser(description=description)
-    parser.add_argument("--cases-dir", type=Path, default=ROOT / "data/data-extracts/data_penalcases")
+    default_cases = ROOT / "data/data-extracts/data_penalcases"
+    parser.add_argument("--cases-dir", type=Path, default=default_cases / "WBC" if wbc else default_cases)
     parser.add_argument("--reports-dir", type=Path, default=ROOT / "data/data-extracts/data-extracts-reports")
     parser.add_argument("--population", type=Path, default=ROOT / "data/data-source/ca_doc/county_average_prison_population.csv")
     parser.add_argument("--output", type=Path, default=ROOT / "data/outputs" / output)
     return parser
 
 
-def load_cases(cases_dir, reports_dir):
+def load_cases(cases_dir, reports_dir, *, wbc=False):
     frames = []
     for county, filename in BASE["CASE_FILES"].items():
+        if wbc:
+            filename = filename.removesuffix(".csv") + "_WBC.csv"
         frame = pd.read_csv(cases_dir / filename, dtype={"county_case_number": "string"})
         required = {"county_case_number", "report_id", "total_claimed_amount", "criminal_charge_code", "max_severity"}
         if not required.issubset(frame):
@@ -69,11 +72,23 @@ def add_population(frame, path):
     return result
 
 
-def case_summary(cases):
+def prosecution_declined(cases):
+    """Exclude Amador cases explicitly reported as prosecution declined."""
+    return cases.county.eq("Amador") & cases.case_status.astype("string").str.contains(
+        r"\bPROSECUTION\s+DECLINED\b", case=False, na=False
+    )
+
+
+def case_summary(cases, *, exclude_declined=False):
     summary = cases.groupby("county", sort=False).agg(
         input_rows=("analysis_case_id", "size"),
         administrative_rows_excluded=("administrative_record", "sum"))
-    eligible = cases.loc[~cases.administrative_record]
+    excluded = cases.administrative_record.copy()
+    if exclude_declined:
+        declined = prosecution_declined(cases) & ~cases.administrative_record
+        summary["prosecution_declined_cases_excluded"] = declined.groupby(cases.county).sum()
+        excluded |= declined
+    eligible = cases.loc[~excluded]
     counts = eligible.groupby("county").agg(
         total_cases=("analysis_case_id", "size"),
         cases_without_case_number=("missing_case_number", "sum"))
@@ -87,8 +102,9 @@ def save(frame, path):
 
 
 def main():
-    args = arguments(__doc__, "01a_charges_pp.csv").parse_args()
-    result = add_population(case_summary(load_cases(args.cases_dir, args.reports_dir)), args.population)
+    args = arguments(__doc__, "01a_charges_pp.csv", wbc=True).parse_args()
+    result = add_population(case_summary(load_cases(args.cases_dir, args.reports_dir, wbc=True),
+                                        exclude_declined=True), args.population)
     result["cases_per_1000"] = result.total_cases / result.total_pop * 1000
     save(result.sort_values("cases_per_1000", ascending=False), args.output)
 

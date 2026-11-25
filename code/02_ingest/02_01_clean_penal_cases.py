@@ -23,6 +23,49 @@ OCR_DIGITS = str.maketrans({"S": "5", "$": "5", "O": "0", "I": "1", "L": "1"})
 FY_START, FY_END = pd.Timestamp("2024-07-01"), pd.Timestamp("2025-06-30")
 
 
+# ---------------------------------------------------------------------------
+# AMADOR/MADERA COUNTY CASE NUMBER NORMALIZATION (added 2026-11-24)
+# Repairs OCR misreads of county case numbers before duplicate detection and
+# grouping, so forms for one case are not split across garbled IDs. Vetted
+# against source PDFs: 147 of 153 flagged FY24-25 entries resolve correctly.
+# Applies to Amador and Madera only (NORMALIZED_CASE_NUMBER_COUNTIES).
+#   1. Swap OCR symbols for digits: "§" -> "5", "$" -> "1". IDs matching
+#      neither pattern below receive only the "§" swap (e.g. Madera "§915-21").
+#   2. YYCR#####: keep the first two digits and last five digits; whatever
+#      sits between them (0R, C0R, GR, 8CR, ...) becomes "CR". A stray leading
+#      letter and a sixth trailing digit are dropped.
+#   3. YYMH#####: drop stray letters around "MH" and zero-pad to five digits.
+#   4. Years after 25 are misreads: CR numbers >= 34500 become 25, lower
+#      numbers become 23; MH numbers become 25.
+# ---------------------------------------------------------------------------
+CASE_NUMBER_CR = re.compile(r"[A-Z]?(\d\d)[A-Z0-9]{0,3}?R(\d{5})\d?")
+CASE_NUMBER_MH = re.compile(r"[A-Z]?(\d\d)[A-Z0-9]{0,2}?MH[A-Z]?0*(\d{3,5})")
+LATEST_CASE_YEAR, FIRST_2025_CR_NUMBER = 25, 34500
+NORMALIZED_CASE_NUMBER_COUNTIES = {"amador", "madera"}
+
+
+def normalize_county_case_number(value):
+    """Return the repaired case number; unmatched IDs receive only the "§" swap."""
+    if pd.isna(value):
+        return value
+    text = str(value).split("\n")[0].upper().replace(" ", "")
+    text = text.replace("\u00a7", "5").replace("$", "1")
+    match = CASE_NUMBER_MH.fullmatch(text)
+    if match:
+        year = min(int(match[1]), LATEST_CASE_YEAR)
+        return f"{year:02d}MH{int(match[2]):05d}"
+    match = CASE_NUMBER_CR.fullmatch(text)
+    if match:
+        year, number = int(match[1]), match[2]
+        if year > LATEST_CASE_YEAR:
+            year = 25 if int(number) >= FIRST_2025_CR_NUMBER else 23
+        return f"{year:02d}CR{number}"
+    if "\u00a7" in str(value):
+        return str(value).replace("\u00a7", "5")
+    return value
+# ----------------------- END AMADOR/MADERA NORMALIZATION ---------------------------
+
+
 def unique_join(values, separator=", "):
     return separator.join(dict.fromkeys(
         str(value).strip() for value in values
@@ -110,11 +153,15 @@ def build_classifier(lookup):
     def classify(values):
         cleaned, matched, underlying, modifiers, categories = set(), set(), set(), set(), set()
         unknown = []
+        investigation = False
         for value in values:
             tokens = split_codes(value)
             if not tokens:
                 unknown.append("[missing charge]")
             for token in tokens:
+                if re.fullmatch(r"UNDER\s+INVESTIGATION[.!]?", token, re.I):
+                    investigation = True
+                    continue
                 parsed = parse_code(token)
                 if parsed is None:
                     unknown.append(token)
@@ -150,6 +197,10 @@ def build_classifier(lookup):
         known_max = max(categories, key=RANK.get) if categories else pd.NA
         # A partial low-severity match is not a confirmed case maximum.
         maximum = known_max if categories and (not unknown or known_max == "Violent Crime") else pd.NA
+        # A status-only case still incurred costs. It is resolved as Other,
+        # without hiding genuinely unknown charges alongside the status.
+        if investigation and not categories and not unknown:
+            maximum = "Other"
         return {
             "criminal_charge_code": ", ".join(sorted(cleaned)),
             "recognized_charge_families": ", ".join(sorted(matched)),
@@ -157,7 +208,7 @@ def build_classifier(lookup):
             "modifier_codes": ", ".join(sorted(modifiers)),
             "max_severity": maximum,
             "known_substantive_max_severity": known_max,
-            "charge_severities": ", ".join(sorted(categories, key=RANK.get, reverse=True)),
+            "charge_severities": ", ".join(sorted(categories, key=RANK.get, reverse=True)) if categories else ("Other" if investigation and not unknown else ""),
             "n_unique_charges": len(underlying),
             "unmatched_charge_codes": unique_join(unknown, "; "),
             "charge_review_required": bool(unknown) and known_max != "Violent Crime" if categories else bool(unknown),
@@ -184,12 +235,39 @@ def claim_periods(frame):
     return month.combine_first(start), (month + pd.offsets.MonthEnd(0)).combine_first(end)
 
 
-def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include_diagnostics=False):
+def duplicate_claim_mask(frame):
+    """Later forms with the same CDCR, case number, exact amount, and cost dates.
+
+    Incomplete keys never match. Normalize identifier case/whitespace and Excel
+    integer suffixes, but retain punctuation to avoid conflating distinct IDs.
+    Cost dates are the period from claim_periods (billing month, otherwise the
+    form's start/end dates); forms with missing dates are never duplicates.
+    Identical amounts in different periods are separate reimbursements.
+    """
+    columns = ["subject_cdcr_number", "county_case_number", "total_claimed_amount"]
+    if not set(columns).issubset(frame):
+        return pd.Series(False, index=frame.index)
+    keys = frame[columns].copy()
+    for col in columns[:2]:
+        keys[col] = (keys[col].astype("string").str.upper()
+                     .str.replace(r"\s+", "", regex=True)
+                     .str.replace(r"^(\d+)\.0+$", r"\1", regex=True)
+                     .replace(["", "NAN", "<NA>", "NONE", "NULL", "N/A", "NA", "UNKNOWN", "REDACTED", "[REDACTED]"], pd.NA))
+    # DATE MATCHING: a duplicate must also repeat the dates when costs were incurred.
+    keys["_start"], keys["_end"] = claim_periods(frame)
+    complete = keys.notna().all(axis=1)
+    return complete & keys.duplicated(keep="first")
+
+
+def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_diagnostics=False, include_boundary_crossing=False):
     """Return (all_period_cases, FY2425_cases); never modify the input frame.
 
-    FY output is regrouped from forms overlapping FY, not lifetime case sums.
-    Include each overlapping form's full amount without prorating or clipping dates.
+    FY output is regrouped from forms entirely within FY, not lifetime case sums.
+    Opt into boundary-crossing forms with include_boundary_crossing=True (WBC).
+    Included amounts are never prorated or dates clipped. All-period scope is unchanged.
     Missing/invalid dates stay in all-period output only.
+    Duplicate complete CDCR/case/amount keys keep the first source form before
+    FY selection. Investigation-only forms are retained by default.
     """
     x = frame.copy().reset_index(drop=True)
     x.columns = x.columns.str.strip()
@@ -206,9 +284,6 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include
     x["county"] = county.strip()
     if "report_id" not in x:
         x["report_id"] = [f"source_row_{i + 1}" for i in x.index]
-    ids = x["report_id"].dropna().astype(str).str.strip()
-    if ids[ids.ne("")].duplicated().any():
-        raise ValueError("Duplicate report_id values: resolve duplicate claims before summing.")
     for col in ["subject_name", "case_status"]:
         if col not in x:
             x[col] = pd.NA
@@ -217,6 +292,16 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include
         text = x[col].astype("string").str.strip().replace("", pd.NA)
         text = text.str.replace(r"[$,]", "", regex=True).str.replace(r"^\((.*)\)$", r"-\1", regex=True)
         x[col] = pd.to_numeric(text, errors="raise")
+    # AMADOR/MADERA CASE NUMBER NORMALIZATION: must run before duplicate detection.
+    if county.strip().casefold() in NORMALIZED_CASE_NUMBER_COUNTIES:
+        x["county_case_number"] = x["county_case_number"].map(normalize_county_case_number)
+    duplicates = duplicate_claim_mask(x)
+    if duplicates.any():
+        warnings.warn(f"Dropped {duplicates.sum()} duplicate claims by CDCR/case/amount/dates (keeping first).", stacklevel=2)
+        x = x.loc[~duplicates].copy()
+    ids = x["report_id"].dropna().astype(str).str.strip()
+    if ids[ids.ne("")].duplicated().any():
+        raise ValueError("Duplicate report_id values: resolve duplicate claims before summing.")
     x["_start"], x["_end"] = claim_periods(x)
     x["date_review_required"] = x["_start"].isna() | x["_end"].isna() | x["_end"].lt(x["_start"])
     x["county_case_number"] = x["county_case_number"].astype("string").str.strip().replace("", pd.NA)
@@ -258,8 +343,15 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=False, include
         return pd.DataFrame(rows)
 
     all_cases = aggregate(x)
-    # Select individual forms before grouping, including either FY boundary.
-    in_fy = ~x["date_review_required"] & x["_start"].le(FY_END) & x["_end"].ge(FY_START)
+    # Select forms before grouping so one crossing form cannot exclude a whole case.
+    overlaps = ~x["date_review_required"] & x["_start"].le(FY_END) & x["_end"].ge(FY_START)
+    crossing = overlaps & (x["_start"].lt(FY_START) | x["_end"].gt(FY_END))
+    if crossing.any():
+        action = "Included (WBC)" if include_boundary_crossing else "Excluded"
+        amount = x.loc[crossing, "total_claimed_amount"].sum(min_count=1)
+        warnings.warn(f"{action} {crossing.sum()} boundary-crossing forms totaling ${amount:,.2f}; "
+                      "this is their full claimed amount, not an estimate of out-of-FY costs.", stacklevel=2)
+    in_fy = overlaps if include_boundary_crossing else overlaps & ~crossing
     uncertain = x["date_review_required"]
     if uncertain.any():
         warnings.warn(f"{uncertain.sum()} claims have missing/invalid dates; excluded from FY output.", stacklevel=2)
@@ -400,12 +492,17 @@ def main():
     parser.add_argument("--sheet", default=0, help="Input Excel sheet name; defaults to first sheet.")
     parser.add_argument("--lookup-sheet", default=0)
     parser.add_argument("--output-dir", type=Path, default=Path("cleaned_cases"))
-    parser.add_argument("--keep-investigation", action="store_true")
+    parser.add_argument("--include-boundary-crossing", action="store_true", help="WBC: include whole forms overlapping either FY boundary; default requires forms entirely within FY.")
+    investigation = parser.add_mutually_exclusive_group()
+    investigation.add_argument("--keep-investigation", dest="keep_investigation", action="store_true", help="Retain investigation-only forms (default).")
+    investigation.add_argument("--exclude-investigation", dest="keep_investigation", action="store_false", help="Exclude investigation-only forms before grouping.")
+    parser.set_defaults(keep_investigation=True)
     parser.add_argument("--corrections", type=Path, help="Optional report-specific PDF review CSV for the review output only.")
     args = parser.parse_args()
     claims, lookup = read_table(args.input, args.sheet), read_table(args.lookup, args.lookup_sheet)
     all_cases, fy_cases = clean_cases(
-        claims, lookup, args.county, keep_investigation=args.keep_investigation, include_diagnostics=True)
+        claims, lookup, args.county, keep_investigation=args.keep_investigation, include_diagnostics=True,
+        include_boundary_crossing=args.include_boundary_crossing)
     if all_cases.empty:
         raise ValueError("No eligible claim rows remain; no output files written.")
     slug = re.sub(r"[^a-z0-9]+", "_", all_cases["county"].iloc[0].lower()).strip("_")

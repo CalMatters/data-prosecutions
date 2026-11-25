@@ -1,5 +1,5 @@
 county,input_rows,administrative_rows_excluded,total_cases,cases_without_case_number,total_pop,cases_per_1000,da_budget,fiscal_year,budget_source,budget_missing
-Amador,547,0,547,2,3874.0,141.19772844605058,6115000.0,2024-2025,,False
+Amador,462,0,462,2,3874.0,119.25658234383067,6115000.0,2024-2025,,False
 Madera,1025,7,1018,1,5205.5,195.56238593795024,6139000.0,2024-2025,https://www.maderacounty.com/home/showpublisheddocument/44774/638841168382930000,False
 Marin,94,0,94,43,2962.666667,31.72817281371195,15276000.0,2024-2025,,False
 Monterey,1168,1,1167,0,6698.083333,174.2289461002142,37231000.0,2024-2025,,False

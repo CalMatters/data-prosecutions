@@ -1,7 +1,7 @@
 """Export FY24-25 claimed reimbursement dollars per 1,000 state prisoners.
 
 Use claim-period-filtered *_2425.csv inputs, never lifetime *_all.csv totals.
-FY outputs include full amounts of forms overlapping FY, without proration.
+Default FY outputs include only forms entirely within FY, without proration.
 Claimed amounts are not necessarily amounts paid or the full cost of prosecution.
 The denominator is the county's average state-prison population, Jul 2024-Jun 2025.
 """

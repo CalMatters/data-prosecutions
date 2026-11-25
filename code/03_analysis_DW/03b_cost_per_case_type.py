@@ -72,10 +72,12 @@ def summarize(cases, minimum=10):
     audit["charge_group"] = matches.map(lambda groups: groups[-1] if groups else pd.NA)
     audit["matched_groups"] = matches.map(lambda groups: " | ".join(groups))
     audit["multiple_charge_groups"] = matches.str.len().gt(1)
-    audit["included"] = ~audit.administrative_record & audit.charge_group.notna()
+    declined = COMMON["prosecution_declined"](audit)
+    audit["included"] = ~audit.administrative_record & ~declined & audit.charge_group.notna()
     audit["exclusion_reason"] = ""
     audit.loc[audit.charge_group.isna(), "exclusion_reason"] = "No matching offense group"
     audit.loc[audit.administrative_record, "exclusion_reason"] = "Administrative form, not an individual case"
+    audit.loc[declined, "exclusion_reason"] = "Prosecution declined (Amador)"
     grid = pd.MultiIndex.from_product([COMMON["COUNTIES"], GROUPS], names=["county", "charge_group"])
     detail = audit.loc[audit.included].groupby(["county", "charge_group"]).agg(
         n_cases=("analysis_case_id", "size"), n_with_value=("total_claimed_amount", "count"),
@@ -99,7 +101,7 @@ def main():
     wide, detail, audit = summarize(cases, args.min_n)
     COMMON["save"](wide, args.output)
     COMMON["save"](detail, args.output.with_name(args.output.stem + "_detail.csv"))
-    columns = ["county", "analysis_case_id", "county_case_number", "report_id", "criminal_charge_code",
+    columns = ["county", "analysis_case_id", "county_case_number", "report_id", "case_status", "criminal_charge_code",
                "total_claimed_amount", "charge_group", "matched_groups", "multiple_charge_groups",
                "included", "exclusion_reason"]
     COMMON["save"](audit[columns], args.output.with_name(args.output.stem + "_assignments.csv"))

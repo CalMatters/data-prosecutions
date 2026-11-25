@@ -1,4 +1,4 @@
-"""Severity-specific case rates, with wide Datawrapper data and a long audit table.
+"""Severity-specific WBC active-case rates, with wide data and a long audit table.
 
 Use supplied max_severity labels, not an inferred legal misdemeanor/strike status.
 Other, Habeas Corpus and unknown rows remain in the audit and percentage denominator.
@@ -13,7 +13,7 @@ SEVERITIES = ["Institutional Crime", "Violent Crime", "Nonviolent Crime"]
 
 
 def summarize(cases, population):
-    cases = cases.loc[~cases.administrative_record].copy()
+    cases = cases.loc[~cases.administrative_record & ~COMMON["prosecution_declined"](cases)].copy()
     cases["severity"] = cases.max_severity.astype("string").str.strip().fillna("Unknown").replace("", "Unknown")
     levels = SEVERITIES + sorted(set(cases.severity) - set(SEVERITIES))
     grid = pd.MultiIndex.from_product([COMMON["COUNTIES"], levels], names=["county", "severity"])
@@ -28,8 +28,8 @@ def summarize(cases, population):
 
 
 def main():
-    args = COMMON["arguments"](__doc__, "03a_severity_breakdown.csv").parse_args()
-    wide, detail = summarize(COMMON["load_cases"](args.cases_dir, args.reports_dir), args.population)
+    args = COMMON["arguments"](__doc__, "03a_severity_breakdown.csv", wbc=True).parse_args()
+    wide, detail = summarize(COMMON["load_cases"](args.cases_dir, args.reports_dir, wbc=True), args.population)
     COMMON["save"](wide, args.output)
     COMMON["save"](detail, args.output.with_name(args.output.stem + "_detail.csv"))
 

@@ -1,0 +1,168 @@
+county_case_number,report_id,subject_name,total_claimed_amount,da_hours,criminal_charge_code,case_status,start_date,end_date,date_range,max_severity,charge_severities
+BCK789 / CS325406,SD-104860-p0003-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+1721110,SD-104860-p0004-f1,,202.12,1.0,PC 4501.5,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1718386,SD-104860-p0005-f1,,129.82,0.5,PC 182,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721098,SD-104860-p0006-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1729242,"SD-104860-p0007-f1, SD-104860-p0017-f1, SD-104860-p0018-f1",,461.76,2.0,"PC 314, PC 4502",,2024-09-26,2024-11-05,9/2024 - 11/2024,Institutional Crime,"Institutional Crime, Nonviolent Crime"
+BCK005/ CS 323291,SD-104860-p0008-f1,,19453.25,80.0,PC 187,,2024-09-17,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
+1714331,SD-104860-p0009-f1,,129.82,0.5,PC 243.9,,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1718313,SD-104860-p0010-f1,,129.82,0.5,PC 4502,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721089,SD-104860-p0011-f1,,129.82,0.5,PC 4502,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721122,SD-104860-p0012-f1,,202.12,1.0,PC 4573,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1648750 / CS330180,SD-104860-p0013-f1,,4776.79,32.0,PC 243.9,,2024-06-24,2024-11-05,6/2024 - 11/2024,Institutional Crime,Institutional Crime
+1711482,SD-104860-p0014-f1,,129.82,0.5,PC 4501.1,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1707874,SD-104860-p0015-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1687197,"SD-104860-p0016-f1, SD-104860-p0026-f1",,13428.359999999999,76.0,PC 187,,2024-08-14,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+1632731 / CS326877,SD-104860-p0019-f1,,4296.96,19.5,PC 220,,2024-07-25,2024-11-05,7/2024 - 11/2024,Violent Crime,Violent Crime
+1690739 / CS331546,SD-104860-p0020-f1,,202.12,1.0,PC 4502(a),,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1711470,SD-104860-p0021-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1707743,SD-104860-p0022-f1,,129.82,0.5,PC 314,,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
+1707604,SD-104860-p0023-f1,,129.82,0.5,PC 314,,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
+1714318,SD-104860-p0025-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+1711641,SD-104860-p0027-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+17226522,SD-104860-p0028-f1,,202.12,1.0,PC 4501,,2024-09-11,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
+SDC254781 / ADQ439,SD-104860-p0029-f1,,5709.14,29.0,PC 245(a)(2),,2024-07-18,2024-11-05,7/2024 - 11/2024,Violent Crime,Violent Crime
+,SD-123511-p0003-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0004-f1,,132.48,0.5,PC 4502,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0005-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0006-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+SCD237678/ADB691,"SD-123511-p0007-f1, SD-141562-p0020-f1",,16042.93,75.0,PC 211,,2025-01-29,2025-07-03,1/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-123511-p0009-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0010-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0011-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0012-f1,,132.48,0.5,PC 4573.6,,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0013-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0014-f1,,251.27,1.0,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0015-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0016-f1,,132.48,0.5,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0017-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0018-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0019-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0020-f1,,132.48,0.5,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0021-f1,,132.48,0.5,PC 4502,,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0022-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0023-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0024-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0025-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0026-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+SCE364279/MBN142,SD-123511-p0027-f1,,531.45,2.0,PC 288(a),,2025-01-22,2025-02-21,1/2025 - 2/2025,Violent Crime,Violent Crime
+CS333428/BCN552,SD-123511-p0028-f1,,198.71,0.75,PC 4573.6,,2025-03-04,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0029-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+SCD237678/P63608,SD-123511-p0030-f1,,31120.51,6.0,PC 187(a),,2025-01-08,2025-04-21,1/2025 - 4/2025,Violent Crime,Violent Crime
+,SD-123511-p0036-f1,,223.93,1.0,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+SCD237822/ADB836,SD-123511-p0037-f1,,4329.82,22.5,PC 211,,2025-01-02,2025-04-21,1/2025 - 4/2025,Violent Crime,Violent Crime
+,SD-123511-p0040-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0041-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SD-123511-p0042-f1,,132.48,0.5,PC 314,,2025-01-14,2025-02-11,1/2025 - 2/2025,Nonviolent Crime,Nonviolent Crime
+CS333430/BCN554,SD-123511-p0043-f1,,461.51,2.0,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+BCK789/SCS325406,SD-141562-p0005-f1,,10133.19,48.0,"PC 4502(a), PC 69",,2025-04-17,2025-06-12,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0006-f1,,251.52,1.0,"PC 187, PC 644",,2025-04-09,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SD-141562-p0007-f1,,93.83,0.25,PC 4501.5,,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0008-f1,,146.4,0.5,PC 4573,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0009-f1,,94.92,0.25,HSC 11364,,2025-06-04,2025-07-15,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
+BCM946/CS331720,SD-141562-p0010-f1,,146.4,0.5,"PC 187, PC 4500, PC 664",,2025-05-30,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
+,SD-141562-p0011-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCN696/CS333764,SD-141562-p0012-f1,,462.86,2.0,PC 4502(a),,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0013-f1,,93.83,0.25,PC 4501,,2025-04-10,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
+BCN687/CS333753,SD-141562-p0014-f1,,391.34,1.75,"PC 4501.5, PC 4502(a)",,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO168/SCS334801,SD-141562-p0015-f1,,268.13,1.0,PC 4573,,2025-04-15,2025-05-06,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0016-f1,,94.92,0.25,"PC 182, PC 4573",,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0017-f1,,94.92,0.25,PC 4573.6,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO368/SCS335238,SD-141562-p0018-f1,,356.65,1.5,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",,2025-04-25,2025-05-12,4/2025 - 5/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SD-141562-p0019-f1,,93.83,0.25,"PC 4502, PC 4573.6",,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0023-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+SSCE236551/MAI894,SD-141562-p0024-f1,,16837.42,85.0,PC 187(a),,2025-04-18,2025-07-11,4/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0028-f1,,146.4,0.5,PC 4501,,2025-05-08,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
+SCD281028/AEM163,SD-141562-p0029-f1,,6920.03,37.0,"PC 286(c)(2)(a), PC 286(f), PC 289(d)",,2025-04-04,2025-07-11,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SD-141562-p0030-f1,,146.4,0.5,PC 4501,,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SD-141562-p0031-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0032-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCO664/CS335955,SD-141562-p0033-f1,,258.96,1.0,PC 4573.6,,2025-05-05,2025-07-02,5/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0034-f1,,94.92,0.25,PC 243.4,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0035-f1,,94.92,0.25,PC 243.4,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO893/CS336402,"SD-141562-p0036-f1, SD-141562-p0092-f1",,715.48,3.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0037-f1,,146.4,0.5,PC 4573.6,,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0038-f1,,93.83,0.25,PC 4502,,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCO815/CS336251,SD-141562-p0039-f1,,252.61,1.0,PC 4501.5,,2025-06-04,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0040-f1,,146.4,0.5,PC 4573.6,,2025-05-15,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCO535/CS335623,SD-141562-p0041-f1,,488.49,2.25,PC 4573.6,,2025-04-09,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0042-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0043-f1,,252.61,1.0,PC 4501.5,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0044-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0045-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0046-f1,,94.92,0.25,PC 4502,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0047-f1,,94.92,0.25,PC 4573.6,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0048-f1,,93.83,0.25,PC 4501,,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SD-141562-p0049-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0050-f1,,94.92,0.25,"PC 182, PC 4573",,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0051-f1,,392.65,2.0,PC 311.10,,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0052-f1,,392.65,2.0,PC 311.10,,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0053-f1,,93.83,0.25,PC 4501.5,,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0054-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0055-f1,,147.48,0.5,PC 4501.5,,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0056-f1,,94.92,0.25,HSC 11364,,2025-06-04,2025-07-14,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
+BCO530/CS335617,SD-141562-p0057-f1,,277.15,1.25,"PC 187, PC 4500, PC 4502(a), PC 664",,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,"Violent Crime, Institutional Crime"
+BCM943/CS331714,SD-141562-p0058-f1,,1149.42,6.0,PC 4501(a),,2025-04-25,2025-06-12,4/2025 - 6/2025,Violent Crime,Violent Crime
+BCO800/CS336212,SD-141562-p0059-f1,,203.21,0.75,PC 4532,,2025-06-11,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0060-f1,,94.92,0.25,PC 4502,,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0061-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0062-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+BCO890/CS336397,"SD-141562-p0063-f1, SD-141562-p0076-f1",,715.48,3.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0064-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCM785/SCS331367,SD-141562-p0065-f1,,2498.0,12.5,PC 187(a),,2025-06-13,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCO534/CS335621,SD-141562-p0066-f1,,698.74,3.25,PC 4573.6,,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0067-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0068-f1,,93.83,0.25,PC 4501.5,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0069-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN685/CS333748,SD-141562-p0070-f1,,475.54,2.0,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",,2025-04-11,2025-07-14,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SD-141562-p0071-f1,,93.83,0.25,PC 4502,,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0072-f1,,146.4,0.5,PC 4501,,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
+BCO887/CS336393,SD-141562-p0073-f1,,252.61,1.0,PC 4501.5,,2025-06-24,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO538/CS335626,SD-141562-p0074-f1,,488.49,2.25,PC 4502(a),,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0075-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0077-f1,,147.48,0.5,"PC 4501.5, PC 4502",,2025-06-05,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0078-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0079-f1,,93.83,0.25,"PC 4502, PC 4573.6",,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0080-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0081-f1,,146.4,0.5,PC 4573.6,,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0082-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0083-f1,,153.83,0.5,PC 4501.5,,2025-06-27,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0084-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0085-f1,,147.48,0.5,PC 4501.5,,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCN552/SCS333428,SD-141562-p0086-f1,,251.52,1.0,PC 4573.6,,2025-04-15,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0087-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0088-f1,,251.52,1.0,PC 4502,,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0089-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0090-f1,,146.4,0.5,PC 4573,,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0091-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN695/CS333763,SD-141562-p0093-f1,,356.65,1.5,"PC 243.9, PC 4501.5, PC 4502, PC 69",,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN686/CS333750,SD-141562-p0094-f1,,356.65,1.5,PC 4501.5,,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SCD113815/HC25943,SD-141562-p0095-f1,,6843.7,10.0,PC 187(a),,2025-05-06,2025-07-11,5/2025 - 7/2025,Violent Crime,Violent Crime
+,SD-141562-p0100-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0101-f1,,146.4,0.5,PC 314,,2025-05-05,2025-06-13,5/2025 - 6/2025,Nonviolent Crime,Nonviolent Crime
+BCO592/CS335748,SD-141562-p0102-f1,,567.99,2.5,PC 4501.5,,2025-05-06,2025-07-14,5/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0103-f1,,147.48,0.5,PC 4501.5,,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0104-f1,,94.92,0.25,PC 4573.6,,2025-06-04,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SD-141562-p0105-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+BCN554/CS333430,SD-141562-p0106-f1,,357.74,1.5,"PC 4501(b), PC 4501.5",,2025-06-10,2025-07-14,6/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SD-141562-p0107-f1,,146.4,0.5,PC 4501,,2025-04-09,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+BCO891/CS336400,SD-141562-p0108-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-26,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+SCS325406 / BCK789 PC,SD-85199-p0003-f1,,429.37,2.0,PC 4501,,2024-10-04,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
+SCS332768 / BCN300 PC,SD-85199-p0004-f1,,233.29,1.0,PC 4573,,2024-10-09,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS330305 / BCM496 PC,"SD-85199-p0005-f1, SD-85199-p0016-f1",,959.46,5.5,"PC 187, PC 664",,2024-10-07,2025-01-28,10/2024 - 1/2025,Violent Crime,Violent Crime
+CS332921 / BCN368 PC,SD-85199-p0006-f1,,229.66,1.0,PC 4501.5,,2024-10-28,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+CS331720 / BCM946 PC,SD-85199-p0007-f1,,273.28,1.0,PC 4500,,2024-10-18,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
+CS327137 / BCL413 PC,SD-85199-p0008-f1,,467.44,2.5,PC 4502,,2024-10-17,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS327133 / BCL411 PC,SD-85199-p0009-f1,,117.16,0.5,PC 4501,,2024-12-06,2025-01-24,12/2024 - 1/2025,Violent Crime,Violent Crime
+SCS332769 / BCN301 PC,SD-85199-p0010-f1,,474.89,2.5,PC 4573,,2024-11-18,2025-01-24,11/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS330630 / BCM567 PC,SD-85199-p0011-f1,,1552.65,9.0,PC 664,,2024-10-21,2025-01-24,10/2024 - 1/2025,,
+CS332768 / BCN300 PC,SD-85199-p0012-f1,,345.79,1.5,PC 4573,,2024-10-08,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCD237678 / ADB691 PC,SD-85199-p0013-f1,,8041.83,43.0,PC 211,,2024-11-04,2025-01-24,11/2024 - 1/2025,Violent Crime,Violent Crime
+CS331111/BCM695 PC,SD-85199-p0014-f1,,110.79,0.5,PC 4573,,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS327138 / BCL414 PC,SD-85199-p0015-f1,,3877.83,24.0,PC 311.11(a),,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+CS332100 / BCN087 PC,SD-85199-p0017-f1,,548.93,3.0,PC 4573,,2024-10-16,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS332767 / BCN299 PC,SD-85199-p0018-f1,,237.11,1.0,PC 4502(a),,2024-10-08,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS331544 / BCM867 PC,SD-85199-p0019-f1,,820.8,4.5,PC 4573,,2024-10-01,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS333108 / BCN439 PC,SD-85199-p0020-f1,,287.37,1.5,PC 4502(a),,2024-10-28,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS326877 / BCL309 PC,SD-85199-p0021-f1,,5963.69,25.5,PC 261(1),,2024-10-01,2025-01-28,10/2024 - 1/2025,Violent Crime,Violent Crime
+SDC254781 / ADQ439 PC,SD-85199-p0022-f1,,9283.8,44.0,PC 245(a)(2),,2024-10-04,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
