@@ -26,6 +26,50 @@ read_table, split_codes, unique_join = _engine.read_table, _engine.split_codes, 
 
 
 DEFAULT_REVIEWS = Path(__file__).with_name("02_02_AMADOR_manualreview.csv")
+
+# ---------------------------------------------------------------------------
+# MANUAL FORM FIXES (PDF spot checks: case numbers, CDCR numbers, claimed amounts)
+# Report-level overrides for fields OCR misread (case identifiers, claimed amounts).
+# 02_01_clean_penal_cases.py reads this table (without running this script) and
+# applies it to Amador claims before duplicate detection and grouping, so a
+# fixed form joins its real case. Keep the value a plain dict literal.
+#   May 27 2025 p139: OCR read the field label "(04) COUNTY CASE NUMBER" and
+#   no CDCR number. PDF shows RYAN GARNER, 24CR34441, BW3332; it repeats
+#   May 27 2025 p50 (same amount and billing month), so it is then dropped
+#   as a duplicate.
+# ---------------------------------------------------------------------------
+MANUAL_CASE_NUMBER_FIXES = {
+    "May 27 2025_scanned_v2_p139": {"county_case_number": "24CR34441", "subject_cdcr_number": "BW3332"},
+    # Case numbers OCR misread (PDF checked 2026-11-29)
+    "May 14 2025_scanned_v2_p75": {"county_case_number": "23CR33356"},    # KIMBERLY KJONAAS; OCR 230R39356
+    "July 8 2025_scanned_v2_p109": {"county_case_number": "23CR32885"},   # DAVID SIGANOFF; OCR took CDCR P33670
+    "July 8 2025_scanned_v2_p75": {"county_case_number": "22CR31945"},    # OCR left case number blank
+    "September 2 2025_scanned_v2_p21": {"county_case_number": "24CR34015"},   # TRACY BLACKWELL; OCR left blank
+    "September 16 2025_scanned_v2_p100": {"county_case_number": "93339"},     # ANTHONY MARTINEZ; OCR left blank
+    # OCR read the field labels "(04) COUNTY CASE NUMBER" / "(03) SUBJECT'S CDCR
+    # NUMBER" (PDF checked 2026-11-29). Costs Apr 16-21 2025; charges
+    # 4501.5PC, 1170.12(a)(d)PC are corrected in 02_02_AMADOR_manualreview.csv.
+    "September 2 2025_scanned_v2_p106": {
+        "subject_name": "RYAN PURRY", "county_case_number": "24CR33651", "subject_cdcr_number": "BB7079",
+        "District Attorney Hours": 0.5, "Legal Secretary Hours": 1.0, "Sr. Admin. Analyst Hours": 0.25,
+        "total_claimed_amount": 187.79, "month": "4", "year": "2025",
+        "case_status": "4/18/2025-SENTENCED, NO CONTEST FELONY PLEA"},
+    # Costs Mar 4-25 2025.
+    "August 7 2025_scanned_v2_p32": {
+        "subject_name": "DIJON BREWER", "county_case_number": "93054", "subject_cdcr_number": "AM2205",
+        "District Attorney Hours": 1.0, "D.A. Investigator Hours": 0.5, "Legal Secretary Hours": 1.5,
+        "Sr. Admin. Analyst Hours": 0.25, "total_claimed_amount": 380.38, "month": "3", "year": "2025",
+        "case_status": "In Process"},
+    # Claimed amounts OCR misread (PDF line 19, checked 2026-11-29)
+    "August 7 2025_scanned_v2_p123": {"total_claimed_amount": 1142.24},   # OCR 41,142.24
+    "May 14 2025_scanned_v2_p67": {"total_claimed_amount": 1245.61},      # MICHAEL JENNISON; OCR 4,245.61
+    "May 14 2025_scanned_v2_p29": {"total_claimed_amount": 122.09},       # KOBE CHARLES; OCR 422.09
+    "May 27 2025_scanned_v2_p141": {"total_claimed_amount": 1931.57},     # RICKY LUCERO; OCR 4,931.57
+    "May 27 2025_scanned_v2_p143": {"total_claimed_amount": 1363.77},     # WALTER MALDONADO; OCR 4,363.77
+    "July 22 2025_scanned_v2_p184": {"total_claimed_amount": 1306.78},    # MARQUISE HILEY; OCR 4,306.78
+    "Jan 15 2025_scanned_v2_p204": {"total_claimed_amount": 2606.92},     # PHILLIP ZAMORA; OCR 2,806.92
+}
+# ----------------------------- END MANUAL FORM FIXES -----------------------------
 # These are the notebook's provisional aliases, NOT PDF-verified corrections.
 ALIAS_GROUPS = {
     "4501": "4601 4801 4901 4504 4507 45071 450I1 A501",
@@ -273,6 +317,9 @@ def apply_amador_corrections(all_cases, fy_cases, claims, lookup, reviews, *, al
             value = "; ".join(corrected)
         return value, has_review, used_provisional, audit
 
+    # AMADOR FORM 1B RECONCILIATION: date forms by batch billing month, as 02_01 does.
+    if "source_file" in source:
+        source = _engine.assign_batch_billing_month(source.copy())
     starts, ends = claim_periods(source.reset_index(drop=True))
     fy_ids = set(source.index[(starts.le(FY_END) & ends.ge(FY_START) & ends.ge(starts)).to_numpy()])
 

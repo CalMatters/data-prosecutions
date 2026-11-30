@@ -1,13 +1,13 @@
 county,charge_group,n_cases,n_with_value,median_claimed_amount,suppressed,display_value
-Amador,Low-level non-assault,28,28,826.98,False,826.98
-Amador,Prison drugs/contraband,31,31,1044.12,False,1044.12
-Amador,Weapon possession,63,63,857.94,False,857.94
-Amador,"Battery, including gassing",116,116,759.1899999999999,False,759.1899999999999
-Amador,Aggravated assault / serious or violent felonies,88,88,1325.375,False,1325.375
+Amador,Low-level non-assault,25,25,906.0800000000002,False,906.0800000000002
+Amador,Prison drugs/contraband,30,30,1167.275,False,1167.275
+Amador,Weapon possession,61,61,898.5799999999999,False,898.5799999999999
+Amador,"Battery, including gassing",113,113,808.1,False,808.1
+Amador,Aggravated assault / serious or violent felonies,88,88,1306.2400000000002,False,1306.2400000000002
 Madera,Low-level non-assault,5,5,271.0,True,
-Madera,Prison drugs/contraband,201,201,935.0,False,935.0
+Madera,Prison drugs/contraband,200,200,933.0,False,933.0
 Madera,Weapon possession,32,32,1220.0,False,1220.0
-Madera,"Battery, including gassing",166,166,517.0,False,517.0
+Madera,"Battery, including gassing",165,165,520.0,False,520.0
 Madera,Aggravated assault / serious or violent felonies,88,88,1091.5,False,1091.5
 Marin,Low-level non-assault,9,9,146.16,True,
 Marin,Prison drugs/contraband,17,17,146.16,False,146.16

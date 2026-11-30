@@ -29,6 +29,9 @@ FY_START, FY_END = pd.Timestamp("2024-07-01"), pd.Timestamp("2025-06-30")
 # grouping, so forms for one case are not split across garbled IDs. Vetted
 # against source PDFs: 147 of 153 flagged FY24-25 entries resolve correctly.
 # Applies to Amador and Madera only (NORMALIZED_CASE_NUMBER_COUNTIES).
+#   0. Strip a parenthesis and all text after it (added 2026-11-29), e.g.
+#      "230R33158\r\n(05)" -> "230R33158", "25CR35131\r\n(05) NAME" ->
+#      "25CR35131". Values that begin with "(" (field labels) are left as-is.
 #   1. Swap OCR symbols for digits: "§" -> "5", "$" -> "1". IDs matching
 #      neither pattern below receive only the "§" swap (e.g. Madera "§915-21").
 #   2. YYCR#####: keep the first two digits and last five digits; whatever
@@ -37,19 +40,38 @@ FY_START, FY_END = pd.Timestamp("2024-07-01"), pd.Timestamp("2025-06-30")
 #   3. YYMH#####: drop stray letters around "MH" and zero-pad to five digits.
 #   4. Years after 25 are misreads: CR numbers >= 34500 become 25, lower
 #      numbers become 23; MH numbers become 25.
+#   Amador and Madera (added 2026-11-29; PUNCTUATION_CLEANED_COUNTIES):
+#   5. OCR read "C" as "\u20ac": "24\u20acR33471" -> "24CR33471".
+#   6. Punctuation does not block the YYCR/YYMH match ("23CR33044." -> "23CR33044").
+#   7. Other IDs take the "\u00a7" swap, then keep only letters, digits and "-"
+#      (whitespace removed): "RIMS# 24-99" and "RIMS #24-99" -> "RIMS24-99";
+#      "IR #114802" -> "IR114802"; "C R 3 3 1 8 5" -> "CR33185".
 # ---------------------------------------------------------------------------
 CASE_NUMBER_CR = re.compile(r"[A-Z]?(\d\d)[A-Z0-9]{0,3}?R(\d{5})\d?")
 CASE_NUMBER_MH = re.compile(r"[A-Z]?(\d\d)[A-Z0-9]{0,2}?MH[A-Z]?0*(\d{3,5})")
 LATEST_CASE_YEAR, FIRST_2025_CR_NUMBER = 25, 34500
 NORMALIZED_CASE_NUMBER_COUNTIES = {"amador", "madera"}
+PUNCTUATION_CLEANED_COUNTIES = {"amador", "madera"}
 
 
-def normalize_county_case_number(value):
-    """Return the repaired case number; unmatched IDs receive only the "§" swap."""
+def normalize_county_case_number(value, clean_punctuation=False):
+    """Return the repaired case number; unmatched IDs receive only the "§" swap
+    (or, with clean_punctuation, rules 5-7)."""
     if pd.isna(value):
         return value
-    text = str(value).split("\n")[0].upper().replace(" ", "")
+    raw = str(value)
+    # Rule 0: drop a trailing parenthetical and everything after it (OCR picks
+    # up the next field label, e.g. "24CR33651\r\n(05) NAME" -> "24CR33651").
+    head = raw.split("(", 1)[0].strip()
+    if head:
+        value = raw = head
+    if clean_punctuation:
+        raw = raw.replace("\u20ac", "C")
+    lines = raw.splitlines() or [""]
+    text = lines[0].upper().replace(" ", "")
     text = text.replace("\u00a7", "5").replace("$", "1")
+    if clean_punctuation:
+        text = re.sub(r"[^A-Z0-9]", "", text)
     match = CASE_NUMBER_MH.fullmatch(text)
     if match:
         year = min(int(match[1]), LATEST_CASE_YEAR)
@@ -60,10 +82,82 @@ def normalize_county_case_number(value):
         if year > LATEST_CASE_YEAR:
             year = 25 if int(number) >= FIRST_2025_CR_NUMBER else 23
         return f"{year:02d}CR{number}"
-    if "\u00a7" in str(value):
-        return str(value).replace("\u00a7", "5")
+    if clean_punctuation:
+        return re.sub(r"[^A-Za-z0-9-]", "", raw.replace("\u00a7", "5")) or pd.NA
+    if "\u00a7" in raw:
+        return raw.replace("\u00a7", "5")
     return value
 # ----------------------- END AMADOR/MADERA NORMALIZATION ---------------------------
+
+
+# AMADOR FORM 1B RECONCILIATION (added 2026-11-29) ----------------------------
+# Amador files one claim batch (source PDF) per billing month; the batch's
+# Form 1B total is the amount certified for that month. Two rules make the
+# Form 1A pages sum to those totals:
+#   1. Every form takes its batch's billing month: the month most of the
+#      batch's forms state. Fills undated forms and overrides OCR month misreads.
+#   2. Within a batch, a later form repeating an earlier form's subject name,
+#      case number and amount is a reprinted page and is dropped.
+BATCH_RULE_COUNTIES = {"amador"}
+
+
+def assign_batch_billing_month(frame):
+    """Set month/year on every form to the most common billing month of its source_file."""
+    period = (pd.to_numeric(frame["year"], errors="coerce") * 100
+              + pd.to_numeric(frame["month"], errors="coerce"))
+    batch = period.groupby(frame["source_file"]).agg(
+        lambda s: s.mode().iloc[0] if s.notna().any() else float("nan"))
+    period = frame["source_file"].map(batch)
+    frame["year"], frame["month"] = period // 100, period % 100
+    return frame
+
+
+def same_batch_duplicate_mask(frame):
+    """Later forms repeating an earlier form's batch, subject name, case number and amount."""
+    keys = pd.DataFrame({
+        "batch": frame["source_file"],
+        "name": (frame["subject_name"].astype("string").str.upper()
+                 .str.replace(r"[^A-Z]", "", regex=True).replace("", pd.NA)),
+        "case": frame["county_case_number"].astype("string").str.strip().replace("", pd.NA),
+        "amount": frame["total_claimed_amount"].round(2),
+    })
+    return keys.notna().all(axis=1) & keys.duplicated(keep="first")
+# ----------------------- END AMADOR FORM 1B RECONCILIATION -------------------------
+
+
+# Amador manual case number fixes live in the Amador step-02 script; read the
+# literal table without executing that script (it imports this module).
+AMADOR_MANUAL_FIXES_PATH = Path(__file__).with_name("02_02_clean_penal_cases_Amador.py")
+
+
+def amador_manual_case_fixes(path=AMADOR_MANUAL_FIXES_PATH):
+    """Return {report_id: {column: value}} from MANUAL_CASE_NUMBER_FIXES, or {}."""
+    import ast
+    if not Path(path).exists():
+        return {}
+    for node in ast.parse(Path(path).read_text()).body:
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "MANUAL_CASE_NUMBER_FIXES" for t in node.targets):
+            return ast.literal_eval(node.value)
+    return {}
+
+
+def apply_manual_case_fixes(frame, fixes):
+    """Overwrite listed columns for listed report_ids; every report_id must exist."""
+    if not fixes:
+        return frame
+    ids = frame["report_id"].astype(str).str.strip()
+    missing = sorted(set(fixes) - set(ids))
+    if missing:
+        warnings.warn(f"Manual case fixes not found in claims: {missing}", stacklevel=2)
+    for report_id, values in fixes.items():
+        rows = ids.eq(report_id)
+        if not rows.any():
+            continue
+        for column, value in values.items():
+            if column not in frame:
+                raise ValueError(f"Manual fix column not in claims: {column}")
+            frame.loc[rows, column] = value
+    return frame
 
 
 def unique_join(values, separator=", "):
@@ -292,9 +386,21 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_
         text = x[col].astype("string").str.strip().replace("", pd.NA)
         text = text.str.replace(r"[$,]", "", regex=True).str.replace(r"^\((.*)\)$", r"-\1", regex=True)
         x[col] = pd.to_numeric(text, errors="raise")
+    # AMADOR MANUAL CASE NUMBER FIXES (table in 02_02_clean_penal_cases_Amador.py).
+    if county.strip().casefold() == "amador":
+        x = apply_manual_case_fixes(x, amador_manual_case_fixes())
     # AMADOR/MADERA CASE NUMBER NORMALIZATION: must run before duplicate detection.
     if county.strip().casefold() in NORMALIZED_CASE_NUMBER_COUNTIES:
-        x["county_case_number"] = x["county_case_number"].map(normalize_county_case_number)
+        clean_punctuation = county.strip().casefold() in PUNCTUATION_CLEANED_COUNTIES
+        x["county_case_number"] = x["county_case_number"].map(
+            lambda value: normalize_county_case_number(value, clean_punctuation))
+    # AMADOR FORM 1B RECONCILIATION: batch billing month, then drop reprinted pages.
+    if county.strip().casefold() in BATCH_RULE_COUNTIES and "source_file" in x:
+        x = assign_batch_billing_month(x)
+        repeats = same_batch_duplicate_mask(x)
+        if repeats.any():
+            warnings.warn(f"Dropped {repeats.sum()} repeated forms by batch/name/case/amount (keeping first).", stacklevel=2)
+            x = x.loc[~repeats].copy()
     duplicates = duplicate_claim_mask(x)
     if duplicates.any():
         warnings.warn(f"Dropped {duplicates.sum()} duplicate claims by CDCR/case/amount/dates (keeping first).", stacklevel=2)
