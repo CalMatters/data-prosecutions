@@ -46,6 +46,8 @@ MANUAL_CASE_NUMBER_FIXES = {
     "July 8 2025_scanned_v2_p75": {"county_case_number": "22CR31945"},    # OCR left case number blank
     "September 2 2025_scanned_v2_p21": {"county_case_number": "24CR34015"},   # TRACY BLACKWELL; OCR left blank
     "September 16 2025_scanned_v2_p100": {"county_case_number": "93339"},     # ANTHONY MARTINEZ; OCR left blank
+    "May 14 2025_scanned_v2_p135": {"county_case_number": "21CR30351"},   # TYRONE SOTOLONGO; OCR 24CR30351 (serial 30351)
+    "September 30 2025_scanned_v2_p229": {"county_case_number": "13CR21496"},   # JOSE VEGA; OCR 18CR21496 (serial 21496)
     # OCR read the field labels "(04) COUNTY CASE NUMBER" / "(03) SUBJECT'S CDCR
     # NUMBER" (PDF checked 2026-11-29). Costs Apr 16-21 2025; charges
     # 4501.5PC, 1170.12(a)(d)PC are corrected in 02_02_AMADOR_manualreview.csv.

@@ -87,6 +87,28 @@ def normalize_county_case_number(value, clean_punctuation=False):
     if "\u00a7" in raw:
         return raw.replace("\u00a7", "5")
     return value
+
+
+# CR serials reviewed 2026-11-30 and deliberately left under two case numbers
+# (outside FY24-25, or no OCR misread found); not re-flagged on each run.
+REVIEWED_CR_SERIAL_CONFLICTS = {"amador": {"15403", "33626", "33782"}}
+
+
+def cr_serial_conflicts(cases):
+    """Grouped YYCR##### cases whose five-digit serial appears under another year.
+
+    CR serials rise with each new case, so one serial should map to one case
+    number; a shared serial usually means OCR misread the year (e.g. 24CR30351
+    for 21CR30351). Flag only: fix confirmed misreads in the manual fix table.
+    """
+    numbers = cases["county_case_number"].astype("string").str.strip()
+    serial = numbers.str.extract(r"^\d\dCR(\d{5})$", expand=False)
+    shared = serial.notna() & serial.map(serial.value_counts()).gt(1).fillna(False).astype(bool)
+    columns = [c for c in ["county_case_number", "subject_name", "subject_cdcr_number", "report_id",
+                           "n_reports", "total_claimed_amount", "date_range"] if c in cases]
+    result = cases.loc[shared, columns].copy()
+    result.insert(0, "cr_serial", serial[shared])
+    return result.sort_values(["cr_serial", "county_case_number"]).reset_index(drop=True)
 # ----------------------- END AMADOR/MADERA NORMALIZATION ---------------------------
 
 
@@ -623,6 +645,14 @@ def main():
     path = args.output_dir / f"{slug}_no_penalmatch.csv"
     review.to_csv(path, index=False, date_format="%Y-%m-%d")
     print(f"{path}: {len(review)} nonviolent/unknown cases with unresolved charges; suggestions not applied to main outputs")
+    conflicts = cr_serial_conflicts(all_cases)
+    reviewed = REVIEWED_CR_SERIAL_CONFLICTS.get(all_cases["county"].iloc[0].strip().casefold(), set())
+    conflicts = conflicts.loc[~conflicts.cr_serial.isin(reviewed)]
+    if len(conflicts):
+        listing = "; ".join(f"{serial}: {', '.join(group.county_case_number)}"
+                            for serial, group in conflicts.groupby("cr_serial"))
+        warnings.warn(f"{conflicts.cr_serial.nunique()} CR serials appear under more than one case number "
+                      f"(possible misread years): {listing}", stacklevel=2)
 
 
 if __name__ == "__main__":

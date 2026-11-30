@@ -1,9 +1,9 @@
 county,charge_group,n_cases,n_with_value,median_claimed_amount,suppressed,display_value
 Amador,Low-level non-assault,25,25,906.0800000000002,False,906.0800000000002
-Amador,Prison drugs/contraband,30,30,1167.275,False,1167.275
+Amador,Prison drugs/contraband,29,29,1187.05,False,1187.05
 Amador,Weapon possession,61,61,898.5799999999999,False,898.5799999999999
 Amador,"Battery, including gassing",113,113,808.1,False,808.1
-Amador,Aggravated assault / serious or violent felonies,88,88,1306.2400000000002,False,1306.2400000000002
+Amador,Aggravated assault / serious or violent felonies,87,87,1342.21,False,1342.21
 Madera,Low-level non-assault,5,5,271.0,True,
 Madera,Prison drugs/contraband,200,200,933.0,False,933.0
 Madera,Weapon possession,32,32,1220.0,False,1220.0
