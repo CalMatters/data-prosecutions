@@ -112,6 +112,37 @@ def cr_serial_conflicts(cases):
 # ----------------------- END AMADOR/MADERA NORMALIZATION ---------------------------
 
 
+# AMADOR CASE STATUS DATE REPAIR (added 2026-11-30) ---------------------------
+# Repairs OCR misreads in the leading m/d/yyyy date of a case status, before
+# grouping, so a resolved case keeps a usable resolution date. Checked against
+# billing months: every repaired FY24-25 date falls in or before its form's month.
+#   1. "§" and "$" are a misread "5": "§/16/2025" -> "5/16/2025", "7/$/2024" -> "7/5/2024".
+#   2. A slash misread as "1" (date has one slash, not two): "4/412025" ->
+#      "4/4/2025", "4/512024" -> "4/5/2024", "4111/2025" -> "4/11/2025".
+# Anything else is left as-is (e.g. "8/0/2024", "131/2025", "413/24").
+STATUS_DATE_COUNTIES = {"amador"}
+STATUS_DATE = re.compile(r"^[\d§$/]+")
+MISSING_DAY_SLASH = re.compile(r"(\d{1,2})/(\d{1,2})1(\d{4})")
+MISSING_MONTH_SLASH = re.compile(r"(\d)1(\d{1,2})/(\d{4})")
+
+
+def repair_status_date(value):
+    """Return the status with OCR misreads fixed in its leading date."""
+    if pd.isna(value):
+        return value
+    text = str(value)
+    match = STATUS_DATE.match(text)
+    if not match:
+        return value
+    date = match[0].replace("§", "5").replace("$", "5")
+    for pattern in (MISSING_DAY_SLASH, MISSING_MONTH_SLASH):
+        if pattern.fullmatch(date):
+            date = pattern.sub(r"\1/\2/\3", date)
+            break
+    return date + text[match.end():]
+# ----------------------- END AMADOR CASE STATUS DATE REPAIR ------------------------
+
+
 # AMADOR FORM 1B RECONCILIATION (added 2026-11-29) ----------------------------
 # Amador files one claim batch (source PDF) per billing month; the batch's
 # Form 1B total is the amount certified for that month. Two rules make the
@@ -416,6 +447,9 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_
         clean_punctuation = county.strip().casefold() in PUNCTUATION_CLEANED_COUNTIES
         x["county_case_number"] = x["county_case_number"].map(
             lambda value: normalize_county_case_number(value, clean_punctuation))
+    # AMADOR CASE STATUS DATE REPAIR: before grouping so repaired statuses dedupe.
+    if county.strip().casefold() in STATUS_DATE_COUNTIES:
+        x["case_status"] = x["case_status"].map(repair_status_date)
     # AMADOR FORM 1B RECONCILIATION: batch billing month, then drop reprinted pages.
     if county.strip().casefold() in BATCH_RULE_COUNTIES and "source_file" in x:
         x = assign_batch_billing_month(x)

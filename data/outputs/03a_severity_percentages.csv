@@ -1,0 +1,19 @@
+county,severity,n_cases,total_cases,pct_cases
+Amador,Institutional Crime,276,368,0.75
+Amador,Violent Crime,72,368,0.1956521739130435
+Amador,Nonviolent Crime,20,368,0.05434782608695652
+Madera,Institutional Crime,815,972,0.838477366255144
+Madera,Violent Crime,124,972,0.12757201646090535
+Madera,Nonviolent Crime,33,972,0.033950617283950615
+Marin,Institutional Crime,70,94,0.7446808510638298
+Marin,Violent Crime,15,94,0.1595744680851064
+Marin,Nonviolent Crime,9,94,0.09574468085106383
+Monterey,Institutional Crime,882,1121,0.7867975022301517
+Monterey,Violent Crime,164,1121,0.1462979482604817
+Monterey,Nonviolent Crime,75,1121,0.06690454950936664
+San Bernardino,Institutional Crime,25,45,0.5555555555555556
+San Bernardino,Violent Crime,14,45,0.3111111111111111
+San Bernardino,Nonviolent Crime,6,45,0.13333333333333333
+San Diego,Institutional Crime,114,166,0.6867469879518072
+San Diego,Violent Crime,46,166,0.27710843373493976
+San Diego,Nonviolent Crime,6,166,0.03614457831325301

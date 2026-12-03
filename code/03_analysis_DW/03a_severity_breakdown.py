@@ -31,7 +31,11 @@ def main():
     args = COMMON["arguments"](__doc__, "03a_severity_breakdown.csv", wbc=True).parse_args()
     wide, detail = summarize(COMMON["load_cases"](args.cases_dir, args.reports_dir, wbc=True), args.population)
     COMMON["save"](wide, args.output)
-    COMMON["save"](detail, args.output.with_name(args.output.stem + "_detail.csv"))
+    detail_path = args.output.with_name(args.output.stem + "_detail.csv")
+    COMMON["save"](detail, detail_path)
+    counts = detail.pivot(index="county", columns="severity", values="n_cases").reindex(columns=SEVERITIES)
+    counts.columns.name = None
+    COMMON["save"](counts.reset_index(), detail_path.with_name(detail_path.stem + "_wide.csv"))
 
 
 if __name__ == "__main__":
