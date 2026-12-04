@@ -112,6 +112,22 @@ def cr_serial_conflicts(cases):
 # ----------------------- END AMADOR/MADERA NORMALIZATION ---------------------------
 
 
+# MONTEREY CASE NUMBER PREFIX (added 2026-12-04) ------------------------------
+# From May 2025 Monterey prints county case numbers as "053-######"; forms
+# through Apr 2025 print the bare six digits. Strip the prefix so the forms
+# group under one case: 233 of the 389 May-Jun 2025 numbers match an FY24-25
+# number once stripped, 203 of those with an identical charge string.
+MONTEREY_CASE_PREFIX = re.compile(r"^\s*053-(\d{6})\s*$")
+
+
+def normalize_monterey_case_number(value):
+    if pd.isna(value):
+        return value
+    match = MONTEREY_CASE_PREFIX.fullmatch(str(value))
+    return match[1] if match else value
+# ----------------------- END MONTEREY CASE NUMBER PREFIX ---------------------
+
+
 # AMADOR CASE STATUS DATE REPAIR (added 2026-11-30) ---------------------------
 # Repairs OCR misreads in the leading m/d/yyyy date of a case status, before
 # grouping, so a resolved case keeps a usable resolution date. Checked against
@@ -499,6 +515,8 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_
         clean_punctuation = county.strip().casefold() in PUNCTUATION_CLEANED_COUNTIES
         x["county_case_number"] = x["county_case_number"].map(
             lambda value: normalize_county_case_number(value, clean_punctuation))
+    if county.strip().casefold() == "monterey":
+        x["county_case_number"] = x["county_case_number"].map(normalize_monterey_case_number)
     # AMADOR CASE STATUS DATE REPAIR: before grouping so repaired statuses dedupe.
     if county.strip().casefold() in STATUS_DATE_COUNTIES:
         x["case_status"] = x["case_status"].map(repair_status_date)
