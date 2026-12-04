@@ -17,11 +17,9 @@ After required inputs are in place under `./inputs/` (see above), run stages in 
 | Step                 | Command                          | 
 | -------------------- | -------------------------------- | 
 | Extract data from PDFs | `01_ocr_county_folder.py`, `02_extract4750_from_county_1A.py`, `03_fact_check4750.py`| 
-| FY24-25 data case-by-case  | `02_01_clean_penal_cases.py` |
-| Individual County Statistics | `TKTK`     | 
-| Comparative Statics        | `TKTK`          | 
-| Analysis exports     | `TKTK` | 
-| Full sequence        | `TKTK`         | 
+| FY24-25 data case-by-case  | `02_01_clean_penal_cases.py`, `02_02_clean_penal_cases_[county].py`, `02_03_trunc_penal_cases_[county].py` |
+| Comparative Analysis        | `01a_charges_pp.py`, `03a_severity_breakdown.py`, `03b_cost_per_case_type_10mo.py`          | 
+| Analysis exports     | `01a_charges_pp.csv`, `03a_severity_breakdown.csv`, `03b_cost_per_case_type` | 
 
 ## Data Coverage 
 
@@ -36,7 +34,7 @@ Some counties also provided additional information on case status that others di
   <thead>
     <tr>
       <th>County</th>
-      <th>Filename of Processed Data</th>
+      <th>`amador_cases_penalcode_2425.csv`</th>
       <th>Time range provided</th>
       <th>Notes</th>
     </tr>
@@ -51,41 +49,36 @@ Some counties also provided additional information on case status that others di
     <tr>
         <td>San Bernardino</td>
         <td>
-            <code> SB Processed Data Link TKTK </code>
+            <code>`sanbernardino_cases_penalcode_2425.csv`</code>
         </td>
         <td>The data provider (State Controller's office) stated this data covered time periods from Oct 2024 to Dec 2025.  Within the data provided, reimbursement periods ranged from July 2022 to June 2025. For comparative analyses, CalMatters subsetted data to include all cases whose end date fell within, whose start date fell within, or which incurred reimbursements over FY24-25 (July 2024 to June 2025). </td>
         <td> </td>
     </tr>
     <tr>
         <td> San Diego</td>
-        <td><code>SB Processed Data Link TKTK</code></td>
+        <td><code>`sandiego_cases_penalcode_2425.csv``</code></td>
         <td> The data provider (State Controller's office) stated this data covered time periods from Oct 2024 to Dec 2025.  Within the data provided, reimbursement periods ranged from  June 2024 to July 2025. For comparative analyses, CalMatters subsetted data to include all cases whose end date fell within, whose start date fell within, or which incurred reimbursements over FY24-25 (July 2024 to June 2025). </td>
         <td></td>
     </tr>
     <tr>
         <td>Madera</td>
-        <td>code>Madera Processed Data Link TKTK</code></td>
+        <td>code>`madera_cases_penalcode_2425.csv`</code></td>
         <td></td>
         <td>Within the data provided, reimbursement periods ranged from 2022 to Aug 2025.</td>
     </tr>
     <tr>
         <td>Monterey</td>
-        <td><code>Monterey processed data TKTK</code></td>
+        <td><code>`monterey_cases_penalcode_2425.csv`</code></td>
         <td>Provided data was stated to cover reimbursements incurred from June 2024 to July 2025. Within the data provided, reimbursements ranged over July 2024 to Dec 2025, and no forms were noted as having covered reimbursements from May to June of 2025.</td>
         <td>CalMatters requested the State Controller's Office and Monterey County representatives for reimbursement forms for May through June of 2025.</td>
     </tr>
     <tr>
         <td>Marin</td>
-        <td><code>Marin processed data TKTK</code>
+        <td><code>`marin_cases_penalcode_2425.csv`</code>
         <td>Within the data provided, reimbursements ranged over April 2023 to October 2025.4</td>
         <td> County case numbers were redacted for 7 of 11 provided source files. Due to the small number of reimbursement claims submitted by Marin County, CalMatters opted to count individual reimbursement claim forms as representative of one unique case in comparative analyses, acknowledging that this could in practice overestimate the number of unique cases charged within the analyzed time period. </td>
     </tr>
     <tr>
-        <td>Fresno</td>
-        <td> Data not processed due to Redacted CCN </td>
-        <td> Fresno time period TKTK </td>
-        <td>County case numbers were redacted on Fresno County's PC4570 1A Forms, which provide line-item costs for reimbursements associated with a case. As such, CalMatters was unable to confirm the number of unique cases charged over the analyzed time period. However, CalMatters was still able to use supplied PC4570 1B Forms, which provide summary costs for total reimbursements associated with the DA's Office. Thus, PC4570 1B summary costs were used in comparative analyses. </td>
-    </tr>
   </tbody>
 </table>
 
@@ -179,7 +172,7 @@ python -m pip install -r requirements.txt
 
 ## Examples of Use
 
-Provided scripts and datasets are used in [TKTK Prosecution for Profit Link], published November 2026.
+Provided scripts and datasets are used in [TKTK Prosecution for Profit Link], published December 2026.
 
 ## Data Use
 
