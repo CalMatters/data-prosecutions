@@ -176,7 +176,7 @@ Provided scripts and datasets are used in [TKTK Prosecution for Profit Link], pu
 
 ## Data Use
 
-If you use this dataset, please mention it was collected and cleaned by CalMatters. If you have any questions about this dataset, feel free to contact kate.li.karia@gmail.com
+If you use this dataset, please mention it was collected and cleaned by CalMatters. If you have any questions about this dataset, feel free to contact john@calmatters.org. 
 
 [CalMatters](https://calmatters.org/) is a nonpartisan, nonprofit journalism venture committed to explaining how California’s state Capitol works and why it matters.
 
