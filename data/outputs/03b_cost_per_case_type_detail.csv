@@ -1,9 +1,9 @@
 county,charge_group,n_cases,n_with_value,median_claimed_amount,suppressed,display_value
-Amador,Low-level non-assault,37,37,730.59,False,730.59
-Amador,Prison drugs/contraband,31,31,1147.5,False,1147.5
-Amador,Weapon possession,63,63,898.5799999999999,False,898.5799999999999
-Amador,"Battery, including gassing",125,125,808.1,False,808.1
-Amador,Aggravated assault / serious or violent felonies,92,92,1318.535,False,1318.535
+Amador,Low-level non-assault,25,25,906.0800000000002,False,906.0800000000002
+Amador,Prison drugs/contraband,29,29,1187.05,False,1187.05
+Amador,Weapon possession,61,61,898.5799999999999,False,898.5799999999999
+Amador,"Battery, including gassing",113,113,808.1,False,808.1
+Amador,Aggravated assault / serious or violent felonies,87,87,1342.21,False,1342.21
 Madera,Low-level non-assault,5,5,271.0,True,
 Madera,Prison drugs/contraband,200,200,933.0,False,933.0
 Madera,Weapon possession,32,32,1220.0,False,1220.0
@@ -24,8 +24,8 @@ San Bernardino,Prison drugs/contraband,4,4,510.0,True,
 San Bernardino,Weapon possession,2,2,543.0,True,
 San Bernardino,"Battery, including gassing",11,11,739.0,False,739.0
 San Bernardino,Aggravated assault / serious or violent felonies,12,12,2511.5,False,2511.5
-San Diego,Low-level non-assault,4,4,131.14999999999998,True,
-San Diego,Prison drugs/contraband,42,42,146.15,False,146.15
-San Diego,Weapon possession,17,17,129.82,False,129.82
-San Diego,"Battery, including gassing",12,12,132.48,False,132.48
-San Diego,Aggravated assault / serious or violent felonies,25,25,356.65,False,356.65
+San Diego,Low-level non-assault,0,0,,True,
+San Diego,Prison drugs/contraband,11,11,450.23,False,450.23
+San Diego,Weapon possession,7,7,237.11,True,
+San Diego,"Battery, including gassing",4,4,293.155,True,
+San Diego,Aggravated assault / serious or violent felonies,16,16,2739.62,False,2739.62

@@ -5,8 +5,9 @@ legal classification. Each case enters its highest-priority matching group once.
 Enhancements/attempt (e.g. 664) alone do not establish the underlying offense.
 Uses FY24-25 cases built only from forms entirely within the FY (not the WBC
 files used by 03a), so medians reflect FY24-25 costs alone.
-Declined referrals are kept for every county (apples to apples): Amador's
-"prosecution declined" cases and San Diego's "Rejected" referrals both count.
+Declined referrals are dropped for every county (apples to apples): medians use
+only cases the DA prosecuted, excluding Amador's "prosecution declined" cases
+and San Diego's "Rejected" referrals.
 """
 from pathlib import Path
 import re
@@ -68,11 +69,12 @@ def find_charge_groups(value):
     return [group for group, matched in zip(GROUPS, matches) if matched]
 
 
-# DECLINED REFERRALS (decided 2026-12-04): keep Amador "prosecution declined" and
-# San Diego "Reject"/"Rejected" cases in the medians, so counties are compared on
-# the same basis. True drops both together (not one county without the other).
+# DECLINED REFERRALS (revised 2026-12-04): drop Amador "prosecution declined" and
+# San Diego "Reject"/"Rejected" cases from the medians, so medians reflect only
+# cases where prosecution went forward. True drops both together (not one county
+# without the other); False keeps both.
 # 03a/03c and case counts follow 01a_charges_pp.py instead (Amador declined dropped).
-EXCLUDE_DECLINED_REFERRALS = False
+EXCLUDE_DECLINED_REFERRALS = True
 
 
 def summarize(cases, minimum=10):
