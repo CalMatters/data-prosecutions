@@ -34,7 +34,7 @@ Some counties also provided additional information on case status that others di
   <thead>
     <tr>
       <th>County</th>
-      <th>`amador_cases_penalcode_2425.csv`</th>
+      <th>File</th>
       <th>Time range provided</th>
       <th>Notes</th>
     </tr>
@@ -42,40 +42,40 @@ Some counties also provided additional information on case status that others di
   <tbody>
     <tr>
         <td>Amador</td>
-        <td><code> [AMADOR TKTK] </code></td>
-        <td> The data provider (State Controller's office) stated this data covered time periods from Oct 2024 to Dec 2025. Within the data provided, reimbursement periods ranged from April 2024 to Oct 2025. For comparative analyses, CalMatters subsetted data to include all cases whose end date fell within, whose start date fell within, or which incurred reimbursements over FY24-25 (July 2024 to June 2025). </td>
-        <td> Amador County also provided PC4750 Form 1A data beginning in 2023. This data was not included for analytical purposes because it redacted the county case number.</td>
+        <td><code> amador_cases_penalcode_2425.csv </code></td>
+        <td> Subsetted to cases billed for work done from July 1 2024 to June 30 2025 </td>
+        <td> </td>
     </tr>
     <tr>
         <td>San Bernardino</td>
         <td>
             <code>`sanbernardino_cases_penalcode_2425.csv`</code>
         </td>
-        <td>The data provider (State Controller's office) stated this data covered time periods from Oct 2024 to Dec 2025.  Within the data provided, reimbursement periods ranged from July 2022 to June 2025. For comparative analyses, CalMatters subsetted data to include all cases whose end date fell within, whose start date fell within, or which incurred reimbursements over FY24-25 (July 2024 to June 2025). </td>
+        <td> Subsetted to cases billed for work done from July 1 2024 to June 30 2025</td>
         <td> </td>
     </tr>
     <tr>
         <td> San Diego</td>
         <td><code>`sandiego_cases_penalcode_2425.csv``</code></td>
-        <td> The data provider (State Controller's office) stated this data covered time periods from Oct 2024 to Dec 2025.  Within the data provided, reimbursement periods ranged from  June 2024 to July 2025. For comparative analyses, CalMatters subsetted data to include all cases whose end date fell within, whose start date fell within, or which incurred reimbursements over FY24-25 (July 2024 to June 2025). </td>
-        <td></td>
+        <td> Subsetted to cases billed for work done from July 1 2024. Analytical output that concerns median case costs per offense type considers only these cases, which fell entirely within the fiscal year. Analytical output that concerns the total number of cases open considers also cases that fell partially within the fiscal year (see <code>sandiego_cases_penalcode_2425_WBC.csv</code>). </td>
+        <td> Contains boundary-crossing reimbursement forms (e.g., county does not file reimbursements within the fiscal year). </td>
     </tr>
     <tr>
         <td>Madera</td>
-        <td>code>`madera_cases_penalcode_2425.csv`</code></td>
-        <td></td>
-        <td>Within the data provided, reimbursement periods ranged from 2022 to Aug 2025.</td>
+        <td>code>madera_cases_penalcode_2425.csv</code></td>
+        <td>Subsetted to cases billed for work done from July 1 2024. Analytical output that concerns median case costs per offense type considers only these cases, which fell entirely within the fiscal year. Analytical output that concerns the total number of cases open considers also cases that fell partially within the fiscal year (see <code>madera_cases_penalcode_2425_WBC.csv</code>).</td>
+        <td>Contains boundary-crossing reimbursement forms (e.g., county does not file reimbursements within the fiscal year).</td>
     </tr>
     <tr>
         <td>Monterey</td>
         <td><code>`monterey_cases_penalcode_2425.csv`</code></td>
-        <td>Provided data was stated to cover reimbursements incurred from June 2024 to July 2025. Within the data provided, reimbursements ranged over July 2024 to Dec 2025, and no forms were noted as having covered reimbursements from May to June of 2025.</td>
-        <td>CalMatters requested the State Controller's Office and Monterey County representatives for reimbursement forms for May through June of 2025.</td>
+        <td>Subsetted to cases billed for work done from July 1 2024 to June 30 2025</td>
+        <td></td>
     </tr>
     <tr>
         <td>Marin</td>
         <td><code>`marin_cases_penalcode_2425.csv`</code>
-        <td>Within the data provided, reimbursements ranged over April 2023 to October 2025.4</td>
+        <td>WSubsetted to cases billed for work done from July 1 2024 to June 30 2025. </td>
         <td> County case numbers were redacted for 7 of 11 provided source files. Due to the small number of reimbursement claims submitted by Marin County, CalMatters opted to count individual reimbursement claim forms as representative of one unique case in comparative analyses, acknowledging that this could in practice overestimate the number of unique cases charged within the analyzed time period. </td>
     </tr>
     <tr>
