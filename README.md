@@ -57,12 +57,12 @@ Some counties also provided additional information on case status that others di
     <tr>
         <td> San Diego</td>
         <td><code>`sandiego_cases_penalcode_2425.csv``</code></td>
-        <td> Subsetted to cases billed for work done from July 1 2024. Analytical output that concerns median case costs per offense type considers only these cases, which fell entirely within the fiscal year. Analytical output that concerns the total number of cases open considers also cases that fell partially within the fiscal year (see <code>sandiego_cases_penalcode_2425_WBC.csv</code>). </td>
+        <td> Subsetted to cases billed for work done from July 1 2024 to June 30 2025. Analytical output that concerns median case costs per offense type considers only these cases, which fell entirely within the fiscal year. Analytical output that concerns the total number of cases open considers also cases that fell partially within the fiscal year (see <code>sandiego_cases_penalcode_2425_WBC.csv</code>). </td>
         <td> Contains boundary-crossing reimbursement forms (e.g., county does not file reimbursements within the fiscal year). </td>
     </tr>
     <tr>
         <td>Madera</td>
-        <td>code>madera_cases_penalcode_2425.csv</code></td>
+        <td><code>madera_cases_penalcode_2425.csv</code></td>
         <td>Subsetted to cases billed for work done from July 1 2024. Analytical output that concerns median case costs per offense type considers only these cases, which fell entirely within the fiscal year. Analytical output that concerns the total number of cases open considers also cases that fell partially within the fiscal year (see <code>madera_cases_penalcode_2425_WBC.csv</code>).</td>
         <td>Contains boundary-crossing reimbursement forms (e.g., county does not file reimbursements within the fiscal year).</td>
     </tr>
@@ -75,7 +75,7 @@ Some counties also provided additional information on case status that others di
     <tr>
         <td>Marin</td>
         <td><code>`marin_cases_penalcode_2425.csv`</code>
-        <td>WSubsetted to cases billed for work done from July 1 2024 to June 30 2025. </td>
+        <td>Subsetted to cases billed for work done from July 1 2024 to June 30 2025. </td>
         <td> County case numbers were redacted for 7 of 11 provided source files. Due to the small number of reimbursement claims submitted by Marin County, CalMatters opted to count individual reimbursement claim forms as representative of one unique case in comparative analyses, acknowledging that this could in practice overestimate the number of unique cases charged within the analyzed time period. </td>
     </tr>
     <tr>
@@ -119,9 +119,9 @@ Each observation represents one case.
       </td>
     </tr>
     <tr>
-      <td>District Attorney Hours</td>
+      <td>prosecutorial hours</td>
       <td>
-        <p>Amador County: total hours filed by the District Attorney, summed across reimbursement claim forms for each case All other counties: total hours filed by prosecutorial roles (e.g., Deputy District Attorney, Deputy District Attorney II, etc.), summed across reimbursement claim forms for each case. </p>
+        <p>Amador County: Total hours filed by prosecutorial roles (e.g., Deputy District Attorney, Deputy District Attorney II, etc.), summed across reimbursement claim forms for each case. </p>
       </td>
     </tr>
     <tr>
@@ -145,7 +145,7 @@ Each observation represents one case.
     <tr>
       <td>max_severity</td>
       <td>
-        <p> Editorial variable denoting the severity status of the charge associated with the case. If there were multiple charges, this variable assumes the severity of the most-severe charge. Severity status takes on one of four values: **violent crime** (violent felony classifiable as a "strike" under California's Three Strikes Law, including homicide, mayhem, rape, etc.); **institutional crime** (a felony not classifiable as a strike, such as simple battery; weapon or drug possession; property damage, etc.) and **nonviolent crime** (misdemeanors, such as owning a communications device). "Wobblers" (crimes that can be prosecuted as either a misdemeanor or felony), dependent on the subject background, were classified conservatively as felonies. The fourth value, **Legal Modifiers**, are sentence enhancements or other legal penalties charged in addition to the underlying crime For a comprehensive lookup mapping criminal charges to a severity classification, see <code> Penal Code Lookup </code>code>. </p>
+        <p> Classification of charge severity. If there were multiple charges, this variable assumes the severity of the most-severe charge listed. Charge severities include Violent Felony (classifiable under PC 667.5PC), Nonviolent Felony, and Nonviolent Misdemeanors; all charges were referenced against [California's Legislative Code](https://leginfo.legislature.ca.gov/). A map of charges and their corresponding severity assignment is listed at [penal_code_lookup](https://github.com/CalMatters/data-prosecutions/blob/main/data/data-source/penal_code_lookup.xlsx). </p>
       </td>
     </tr>
     <tr>
