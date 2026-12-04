@@ -6,6 +6,7 @@ Source-identified administrative forms are not counted as individual cases.
 """
 import argparse
 from pathlib import Path
+import re
 import runpy
 
 import pandas as pd
@@ -72,11 +73,33 @@ def add_population(frame, path):
     return result
 
 
+# SAN DIEGO REJECTED REFERRALS (prepared 2026-12-04; OFF pending editor review).
+# San Diego DA forms report "Reject"/"Rejected" for referrals the DA declined to
+# file, comparable to Amador's "prosecution declined". Set True to exclude San
+# Diego cases whose every reported status is Reject/Rejected wherever Amador's
+# declined cases are excluded (03a/03c, case counts). A case with any other
+# status (e.g. "Reject | Issue") stays in. 03b has its own switch
+# (EXCLUDE_DECLINED_REFERRALS) and keeps both counties' declined cases.
+EXCLUDE_SAN_DIEGO_REJECTED = False
+
+
+def san_diego_rejected(cases):
+    """San Diego cases whose every status is Reject or Rejected."""
+    statuses = cases.case_status.astype("string").fillna("").str.split(r"\s*\|\s*")
+    rejected = statuses.map(lambda values: bool([v for v in values if v.strip()]) and all(
+        re.fullmatch(r"reject(ed)?", v.strip(), re.I) for v in values if v.strip()))
+    return cases.county.eq("San Diego") & rejected.astype(bool)
+
+
 def prosecution_declined(cases):
-    """Exclude Amador cases explicitly reported as prosecution declined."""
-    return cases.county.eq("Amador") & cases.case_status.astype("string").str.contains(
+    """Exclude Amador cases explicitly reported as prosecution declined
+    (and San Diego rejected referrals when EXCLUDE_SAN_DIEGO_REJECTED is True)."""
+    declined = cases.county.eq("Amador") & cases.case_status.astype("string").str.contains(
         r"\bPROSECUTION\s+DECLINED\b", case=False, na=False
     )
+    if EXCLUDE_SAN_DIEGO_REJECTED:
+        declined |= san_diego_rejected(cases)
+    return declined
 
 
 def case_summary(cases, *, exclude_declined=False):

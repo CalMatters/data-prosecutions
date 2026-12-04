@@ -22,6 +22,23 @@ def missing_result(classify):
 
 COUNTY = "San Diego"
 
+# ---------------------------------------------------------------------------
+# MANUAL FORM FIXES (source-document entry errors, checked against the SCO PDFs)
+# 02_01_clean_penal_cases.py reads this table (without running this script) and
+# applies it to San Diego claims before duplicate detection and grouping.
+# Keep the value a plain dict literal.
+#   Jan-Apr 2025 p30 (and its reprint p98): BRANDON TAYLOR's form carries
+#   SCD237678/P63608, but SCD237678 is ROBERT CHAVIRA's court number (Chavira's
+#   own forms: SCD237678/ADB691). Taylor's invoice and his Apr-Jul 2025 form
+#   (p95) list SCD113815, so the county mis-entered the number; Taylor and
+#   Chavira stay separate cases. (Decided 2026-12-04.)
+# ---------------------------------------------------------------------------
+MANUAL_CASE_NUMBER_FIXES = {
+    "SanDiego_Jan1_Apr30_DA_p30": {"county_case_number": "SCD113815/HC25943"},
+    "SanDiego_Jan1_Apr30_DA_p98": {"county_case_number": "SCD113815/HC25943"},
+}
+# ----------------------------- END MANUAL FORM FIXES -----------------------------
+
 
 def build_classifier(lookup):
     classify = engine.build_classifier(lookup)

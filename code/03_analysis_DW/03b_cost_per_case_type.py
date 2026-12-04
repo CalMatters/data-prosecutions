@@ -3,6 +3,10 @@
 Replicates the project's 'penal code mapping' presentation scheme, not a fresh
 legal classification. Each case enters its highest-priority matching group once.
 Enhancements/attempt (e.g. 664) alone do not establish the underlying offense.
+Uses FY24-25 cases built only from forms entirely within the FY (not the WBC
+files used by 03a), so medians reflect FY24-25 costs alone.
+Declined referrals are kept for every county (apples to apples): Amador's
+"prosecution declined" cases and San Diego's "Rejected" referrals both count.
 """
 from pathlib import Path
 import re
@@ -64,6 +68,13 @@ def find_charge_groups(value):
     return [group for group, matched in zip(GROUPS, matches) if matched]
 
 
+# DECLINED REFERRALS (decided 2026-12-04): keep Amador "prosecution declined" and
+# San Diego "Reject"/"Rejected" cases in the medians, so counties are compared on
+# the same basis. True drops both together (not one county without the other).
+# 03a/03c and case counts follow 01a_charges_pp.py instead (Amador declined dropped).
+EXCLUDE_DECLINED_REFERRALS = False
+
+
 def summarize(cases, minimum=10):
     if minimum < 1:
         raise ValueError("Minimum sample size must be positive")
@@ -72,12 +83,15 @@ def summarize(cases, minimum=10):
     audit["charge_group"] = matches.map(lambda groups: groups[-1] if groups else pd.NA)
     audit["matched_groups"] = matches.map(lambda groups: " | ".join(groups))
     audit["multiple_charge_groups"] = matches.str.len().gt(1)
-    declined = COMMON["prosecution_declined"](audit)
+    declined = pd.Series(False, index=audit.index)
+    if EXCLUDE_DECLINED_REFERRALS:
+        declined = COMMON["prosecution_declined"](audit) | COMMON["san_diego_rejected"](audit)
     audit["included"] = ~audit.administrative_record & ~declined & audit.charge_group.notna()
     audit["exclusion_reason"] = ""
     audit.loc[audit.charge_group.isna(), "exclusion_reason"] = "No matching offense group"
     audit.loc[audit.administrative_record, "exclusion_reason"] = "Administrative form, not an individual case"
     audit.loc[declined, "exclusion_reason"] = "Prosecution declined (Amador)"
+    audit.loc[declined & audit.county.eq("San Diego"), "exclusion_reason"] = "Referral rejected (San Diego)"
     grid = pd.MultiIndex.from_product([COMMON["COUNTIES"], GROUPS], names=["county", "charge_group"])
     detail = audit.loc[audit.included].groupby(["county", "charge_group"]).agg(
         n_cases=("analysis_case_id", "size"), n_with_value=("total_claimed_amount", "count"),

@@ -1,168 +1,158 @@
 county_case_number,report_id,subject_name,total_claimed_amount,da_hours,criminal_charge_code,case_status,start_date,end_date,date_range,max_severity,charge_severities
-BCK789 / CS325406,SD-104860-p0003-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
-1721110,SD-104860-p0004-f1,,202.12,1.0,PC 4501.5,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1718386,SD-104860-p0005-f1,,129.82,0.5,PC 182,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1721098,SD-104860-p0006-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1729242,"SD-104860-p0007-f1, SD-104860-p0017-f1, SD-104860-p0018-f1",,461.76,2.0,"PC 314, PC 4502",,2024-09-26,2024-11-05,9/2024 - 11/2024,Institutional Crime,"Institutional Crime, Nonviolent Crime"
-BCK005/ CS 323291,SD-104860-p0008-f1,,19453.25,80.0,PC 187,,2024-09-17,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
-1714331,SD-104860-p0009-f1,,129.82,0.5,PC 243.9,,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1718313,SD-104860-p0010-f1,,129.82,0.5,PC 4502,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1721089,SD-104860-p0011-f1,,129.82,0.5,PC 4502,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1721122,SD-104860-p0012-f1,,202.12,1.0,PC 4573,,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1648750 / CS330180,SD-104860-p0013-f1,,4776.79,32.0,PC 243.9,,2024-06-24,2024-11-05,6/2024 - 11/2024,Institutional Crime,Institutional Crime
-1711482,SD-104860-p0014-f1,,129.82,0.5,PC 4501.1,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1707874,SD-104860-p0015-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1687197,"SD-104860-p0016-f1, SD-104860-p0026-f1",,13428.359999999999,76.0,PC 187,,2024-08-14,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
-1632731 / CS326877,SD-104860-p0019-f1,,4296.96,19.5,PC 220,,2024-07-25,2024-11-05,7/2024 - 11/2024,Violent Crime,Violent Crime
-1690739 / CS331546,SD-104860-p0020-f1,,202.12,1.0,PC 4502(a),,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1711470,SD-104860-p0021-f1,,129.82,0.5,PC 182,,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
-1707743,SD-104860-p0022-f1,,129.82,0.5,PC 314,,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
-1707604,SD-104860-p0023-f1,,129.82,0.5,PC 314,,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
-1714318,SD-104860-p0025-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
-1711641,SD-104860-p0027-f1,,129.82,0.5,PC 4501,,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
-17226522,SD-104860-p0028-f1,,202.12,1.0,PC 4501,,2024-09-11,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
-SDC254781 / ADQ439,SD-104860-p0029-f1,,5709.14,29.0,PC 245(a)(2),,2024-07-18,2024-11-05,7/2024 - 11/2024,Violent Crime,Violent Crime
-,SD-123511-p0003-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0004-f1,,132.48,0.5,PC 4502,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0005-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0006-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-SCD237678/ADB691,"SD-123511-p0007-f1, SD-141562-p0020-f1",,16042.93,75.0,PC 211,,2025-01-29,2025-07-03,1/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-123511-p0009-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0010-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0011-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0012-f1,,132.48,0.5,PC 4573.6,,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0013-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0014-f1,,251.27,1.0,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0015-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0016-f1,,132.48,0.5,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0017-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0018-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0019-f1,,146.15,0.5,PC 4573.6,,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0020-f1,,132.48,0.5,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0021-f1,,132.48,0.5,PC 4502,,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0022-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0023-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0024-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0025-f1,,146.15,0.5,PC 4573.6,,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0026-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-SCE364279/MBN142,SD-123511-p0027-f1,,531.45,2.0,PC 288(a),,2025-01-22,2025-02-21,1/2025 - 2/2025,Violent Crime,Violent Crime
-CS333428/BCN552,SD-123511-p0028-f1,,198.71,0.75,PC 4573.6,,2025-03-04,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0029-f1,,93.58,0.25,PC 4573.6,,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-SCD237678/P63608,SD-123511-p0030-f1,,31120.51,6.0,PC 187(a),,2025-01-08,2025-04-21,1/2025 - 4/2025,Violent Crime,Violent Crime
-,SD-123511-p0036-f1,,223.93,1.0,PC 4501.5,,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
-SCD237822/ADB836,SD-123511-p0037-f1,,4329.82,22.5,PC 211,,2025-01-02,2025-04-21,1/2025 - 4/2025,Violent Crime,Violent Crime
-,SD-123511-p0040-f1,,146.15,0.5,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0041-f1,,146.15,0.5,PC 4573.6,,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-,SD-123511-p0042-f1,,132.48,0.5,PC 314,,2025-01-14,2025-02-11,1/2025 - 2/2025,Nonviolent Crime,Nonviolent Crime
-CS333430/BCN554,SD-123511-p0043-f1,,461.51,2.0,PC 4573.6,,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
-BCK789/SCS325406,SD-141562-p0005-f1,,10133.19,48.0,"PC 4502(a), PC 69",,2025-04-17,2025-06-12,4/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0006-f1,,251.52,1.0,"PC 187, PC 644",,2025-04-09,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
-,SD-141562-p0007-f1,,93.83,0.25,PC 4501.5,,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0008-f1,,146.4,0.5,PC 4573,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0009-f1,,94.92,0.25,HSC 11364,,2025-06-04,2025-07-15,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
-BCM946/CS331720,SD-141562-p0010-f1,,146.4,0.5,"PC 187, PC 4500, PC 664",,2025-05-30,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
-,SD-141562-p0011-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCN696/CS333764,SD-141562-p0012-f1,,462.86,2.0,PC 4502(a),,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0013-f1,,93.83,0.25,PC 4501,,2025-04-10,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
-BCN687/CS333753,SD-141562-p0014-f1,,391.34,1.75,"PC 4501.5, PC 4502(a)",,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCO168/SCS334801,SD-141562-p0015-f1,,268.13,1.0,PC 4573,,2025-04-15,2025-05-06,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0016-f1,,94.92,0.25,"PC 182, PC 4573",,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0017-f1,,94.92,0.25,PC 4573.6,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCO368/SCS335238,SD-141562-p0018-f1,,356.65,1.5,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",,2025-04-25,2025-05-12,4/2025 - 5/2025,Violent Crime,"Violent Crime, Institutional Crime"
-,SD-141562-p0019-f1,,93.83,0.25,"PC 4502, PC 4573.6",,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0023-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
-SSCE236551/MAI894,SD-141562-p0024-f1,,16837.42,85.0,PC 187(a),,2025-04-18,2025-07-11,4/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0028-f1,,146.4,0.5,PC 4501,,2025-05-08,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
-SCD281028/AEM163,SD-141562-p0029-f1,,6920.03,37.0,"PC 286(c)(2)(a), PC 286(f), PC 289(d)",,2025-04-04,2025-07-11,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
-,SD-141562-p0030-f1,,146.4,0.5,PC 4501,,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
-,SD-141562-p0031-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0032-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
-BCO664/CS335955,SD-141562-p0033-f1,,258.96,1.0,PC 4573.6,,2025-05-05,2025-07-02,5/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0034-f1,,94.92,0.25,PC 243.4,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0035-f1,,94.92,0.25,PC 243.4,,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCO893/CS336402,"SD-141562-p0036-f1, SD-141562-p0092-f1",,715.48,3.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0037-f1,,146.4,0.5,PC 4573.6,,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0038-f1,,93.83,0.25,PC 4502,,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-BCO815/CS336251,SD-141562-p0039-f1,,252.61,1.0,PC 4501.5,,2025-06-04,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0040-f1,,146.4,0.5,PC 4573.6,,2025-05-15,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-BCO535/CS335623,SD-141562-p0041-f1,,488.49,2.25,PC 4573.6,,2025-04-09,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0042-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0043-f1,,252.61,1.0,PC 4501.5,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0044-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0045-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0046-f1,,94.92,0.25,PC 4502,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0047-f1,,94.92,0.25,PC 4573.6,,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0048-f1,,93.83,0.25,PC 4501,,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
-,SD-141562-p0049-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0050-f1,,94.92,0.25,"PC 182, PC 4573",,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0051-f1,,392.65,2.0,PC 311.10,,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0052-f1,,392.65,2.0,PC 311.10,,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0053-f1,,93.83,0.25,PC 4501.5,,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0054-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0055-f1,,147.48,0.5,PC 4501.5,,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0056-f1,,94.92,0.25,HSC 11364,,2025-06-04,2025-07-14,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
-BCO530/CS335617,SD-141562-p0057-f1,,277.15,1.25,"PC 187, PC 4500, PC 4502(a), PC 664",,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,"Violent Crime, Institutional Crime"
-BCM943/CS331714,SD-141562-p0058-f1,,1149.42,6.0,PC 4501(a),,2025-04-25,2025-06-12,4/2025 - 6/2025,Violent Crime,Violent Crime
-BCO800/CS336212,SD-141562-p0059-f1,,203.21,0.75,PC 4532,,2025-06-11,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0060-f1,,94.92,0.25,PC 4502,,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0061-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0062-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-BCO890/CS336397,"SD-141562-p0063-f1, SD-141562-p0076-f1",,715.48,3.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0064-f1,,94.92,0.25,"PC 187, PC 664",,2025-06-24,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-BCM785/SCS331367,SD-141562-p0065-f1,,2498.0,12.5,PC 187(a),,2025-06-13,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-BCO534/CS335621,SD-141562-p0066-f1,,698.74,3.25,PC 4573.6,,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0067-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0068-f1,,93.83,0.25,PC 4501.5,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0069-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-BCN685/CS333748,SD-141562-p0070-f1,,475.54,2.0,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",,2025-04-11,2025-07-14,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
-,SD-141562-p0071-f1,,93.83,0.25,PC 4502,,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0072-f1,,146.4,0.5,PC 4501,,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
-BCO887/CS336393,SD-141562-p0073-f1,,252.61,1.0,PC 4501.5,,2025-06-24,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCO538/CS335626,SD-141562-p0074-f1,,488.49,2.25,PC 4502(a),,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0075-f1,,93.83,0.25,PC 4502,,2025-05-05,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0077-f1,,147.48,0.5,"PC 4501.5, PC 4502",,2025-06-05,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0078-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0079-f1,,93.83,0.25,"PC 4502, PC 4573.6",,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0080-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0081-f1,,146.4,0.5,PC 4573.6,,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0082-f1,,94.92,0.25,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0083-f1,,153.83,0.5,PC 4501.5,,2025-06-27,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0084-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0085-f1,,147.48,0.5,PC 4501.5,,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-BCN552/SCS333428,SD-141562-p0086-f1,,251.52,1.0,PC 4573.6,,2025-04-15,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0087-f1,,147.48,0.5,PC 4501.5,,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0088-f1,,251.52,1.0,PC 4502,,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0089-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0090-f1,,146.4,0.5,PC 4573,,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0091-f1,,93.83,0.25,PC 4573,,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
-BCN695/CS333763,SD-141562-p0093-f1,,356.65,1.5,"PC 243.9, PC 4501.5, PC 4502, PC 69",,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
-BCN686/CS333750,SD-141562-p0094-f1,,356.65,1.5,PC 4501.5,,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
-SCD113815/HC25943,SD-141562-p0095-f1,,6843.7,10.0,PC 187(a),,2025-05-06,2025-07-11,5/2025 - 7/2025,Violent Crime,Violent Crime
-,SD-141562-p0100-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0101-f1,,146.4,0.5,PC 314,,2025-05-05,2025-06-13,5/2025 - 6/2025,Nonviolent Crime,Nonviolent Crime
-BCO592/CS335748,SD-141562-p0102-f1,,567.99,2.5,PC 4501.5,,2025-05-06,2025-07-14,5/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0103-f1,,147.48,0.5,PC 4501.5,,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0104-f1,,94.92,0.25,PC 4573.6,,2025-06-04,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
-,SD-141562-p0105-f1,,146.4,0.5,PC 4573.6,,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
-BCN554/CS333430,SD-141562-p0106-f1,,357.74,1.5,"PC 4501(b), PC 4501.5",,2025-06-10,2025-07-14,6/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
-,SD-141562-p0107-f1,,146.4,0.5,PC 4501,,2025-04-09,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
-BCO891/CS336400,SD-141562-p0108-f1,,252.61,1.0,"PC 187, PC 664",,2025-06-26,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
-SCS325406 / BCK789 PC,SD-85199-p0003-f1,,429.37,2.0,PC 4501,,2024-10-04,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
-SCS332768 / BCN300 PC,SD-85199-p0004-f1,,233.29,1.0,PC 4573,,2024-10-09,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS330305 / BCM496 PC,"SD-85199-p0005-f1, SD-85199-p0016-f1",,959.46,5.5,"PC 187, PC 664",,2024-10-07,2025-01-28,10/2024 - 1/2025,Violent Crime,Violent Crime
-CS332921 / BCN368 PC,SD-85199-p0006-f1,,229.66,1.0,PC 4501.5,,2024-10-28,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-CS331720 / BCM946 PC,SD-85199-p0007-f1,,273.28,1.0,PC 4500,,2024-10-18,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
-CS327137 / BCL413 PC,SD-85199-p0008-f1,,467.44,2.5,PC 4502,,2024-10-17,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS327133 / BCL411 PC,SD-85199-p0009-f1,,117.16,0.5,PC 4501,,2024-12-06,2025-01-24,12/2024 - 1/2025,Violent Crime,Violent Crime
-SCS332769 / BCN301 PC,SD-85199-p0010-f1,,474.89,2.5,PC 4573,,2024-11-18,2025-01-24,11/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS330630 / BCM567 PC,SD-85199-p0011-f1,,1552.65,9.0,PC 664,,2024-10-21,2025-01-24,10/2024 - 1/2025,,
-CS332768 / BCN300 PC,SD-85199-p0012-f1,,345.79,1.5,PC 4573,,2024-10-08,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCD237678 / ADB691 PC,SD-85199-p0013-f1,,8041.83,43.0,PC 211,,2024-11-04,2025-01-24,11/2024 - 1/2025,Violent Crime,Violent Crime
-CS331111/BCM695 PC,SD-85199-p0014-f1,,110.79,0.5,PC 4573,,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS327138 / BCL414 PC,SD-85199-p0015-f1,,3877.83,24.0,PC 311.11(a),,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-CS332100 / BCN087 PC,SD-85199-p0017-f1,,548.93,3.0,PC 4573,,2024-10-16,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS332767 / BCN299 PC,SD-85199-p0018-f1,,237.11,1.0,PC 4502(a),,2024-10-08,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS331544 / BCM867 PC,SD-85199-p0019-f1,,820.8,4.5,PC 4573,,2024-10-01,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS333108 / BCN439 PC,SD-85199-p0020-f1,,287.37,1.5,PC 4502(a),,2024-10-28,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
-SCS326877 / BCL309 PC,SD-85199-p0021-f1,,5963.69,25.5,PC 261(1),,2024-10-01,2025-01-28,10/2024 - 1/2025,Violent Crime,Violent Crime
-SDC254781 / ADQ439 PC,SD-85199-p0022-f1,,9283.8,44.0,PC 245(a)(2),,2024-10-04,2025-01-24,10/2024 - 1/2025,Violent Crime,Violent Crime
+BCK789 / CS325406,"San Diego _July_November2024_DA_p3, SanDiego_April_July2025_DA_p5, SanDiego_Oct2024_Jan2024_DA_p3","Ainsworth, Tyrell",10692.380000000001,50.5,"PC 4501, PC 4502(a), PC 69",Issue - Ongoing | Closed | Ongoing,2024-08-12,2025-06-12,8/2024 - 6/2025,Violent Crime,"Violent Crime, Institutional Crime"
+1721110,San Diego _July_November2024_DA_p4,"Arevelo, Jason",202.12,1.0,PC 4501.5,Ongoing,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1718386,San Diego _July_November2024_DA_p5,"Arias, Richard",129.82,0.5,PC 182,Reject,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721098,San Diego _July_November2024_DA_p6,"Avina, Juan",129.82,0.5,PC 182,Reject,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1729242,"San Diego _July_November2024_DA_p7, San Diego _July_November2024_DA_p17, San Diego _July_November2024_DA_p18","Bautista, Jacob, Meza, Adrian, Myles, Andre",461.76,2.0,"PC 314, PC 4502",Reject | Issue,2024-09-26,2024-11-05,9/2024 - 11/2024,Institutional Crime,"Institutional Crime, Nonviolent Crime"
+BCK005/ CS 323291,San Diego _July_November2024_DA_p8,"Bond, Leslie",19453.25,80.0,PC 187,Ongoing,2024-09-17,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
+1714331,San Diego _July_November2024_DA_p9,"Bouchot, Jesus",129.82,0.5,PC 243.9,Reject,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1718313,San Diego _July_November2024_DA_p10,"Cottrell, Michael",129.82,0.5,PC 4502,Ongoing- Issue,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721089,San Diego _July_November2024_DA_p11,"Diaz, Albert",129.82,0.5,PC 4502,Reject,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1721122,San Diego _July_November2024_DA_p12,"Hernandez, Joaquin",202.12,1.0,PC 4573,Ongoing,2024-08-29,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1648750 / CS330180,San Diego _July_November2024_DA_p13,"Howard, Brandon",4776.79,32.0,PC 243.9,1/10/2023,2024-06-24,2024-11-05,6/2024 - 11/2024,Institutional Crime,Institutional Crime
+1711482,San Diego _July_November2024_DA_p14,"Johnson, Thomas",129.82,0.5,PC 4501.1,Reject,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1707874,San Diego _July_November2024_DA_p15,"Marruffo, melvin",129.82,0.5,PC 182,Reject,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1687197,"San Diego _July_November2024_DA_p16, San Diego _July_November2024_DA_p26","Mendoza, Michael, Vasquez, Maurice",13428.359999999999,76.0,PC 187,Ongoing,2024-08-14,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+1632731 / CS326877,"San Diego _July_November2024_DA_p19, SanDiego_Oct2024_Jan2024_DA_p21","Price, Immanuel",10260.65,45.0,"PC 220, PC 261(1)",Issue- Ongoing | Closed,2024-07-25,2025-01-28,7/2024 - 1/2025,Violent Crime,Violent Crime
+1690739 / CS331546,San Diego _July_November2024_DA_p20,"Ramirez, Jose",202.12,1.0,PC 4502(a),Ongoing,2024-08-12,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1711470,San Diego _July_November2024_DA_p21,"Rippepoe, Brandon",129.82,0.5,PC 182,Reject,2024-08-14,2024-11-05,8/2024 - 11/2024,Institutional Crime,Institutional Crime
+1707743,San Diego _July_November2024_DA_p22,"Rodriguez, Arturo",129.82,0.5,PC 314,Reject,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
+1707604,San Diego _July_November2024_DA_p23,"Stapleton, Wade",129.82,0.5,PC 314,Reject,2024-08-12,2024-11-05,8/2024 - 11/2024,Nonviolent Crime,Nonviolent Crime
+1714318,San Diego _July_November2024_DA_p25,"Turner, Deshawn",129.82,0.5,PC 4501,Reject,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+1711641,San Diego _July_November2024_DA_p27,"White, Josue",129.82,0.5,PC 4501,Reject,2024-08-12,2024-11-05,8/2024 - 11/2024,Violent Crime,Violent Crime
+17226522,San Diego _July_November2024_DA_p28,"Wilson, Theophilus",202.12,1.0,PC 4501,Issue,2024-09-11,2024-11-05,9/2024 - 11/2024,Violent Crime,Violent Crime
+SDC254781 / ADQ439,"San Diego _July_November2024_DA_p29, SanDiego_Oct2024_Jan2024_DA_p22","Walton, James",14992.939999999999,73.0,PC 245(a)(2),Ongoing,2024-07-18,2025-01-24,7/2024 - 1/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p6,"Alvarez, Ramiro",251.52,1.0,"PC 187, PC 644",Rejected,2025-04-09,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p7,"Aragon, Marcos",93.83,0.25,PC 4501.5,Rejected,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p8,"Arellano, Miguel",146.4,0.5,PC 4573,Rejected,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p9,"Arias, Dillon",94.92,0.25,HSC 11364,Rejected,2025-06-04,2025-07-15,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
+BCM946/CS331720,"SanDiego_April_July2025_DA_p10, SanDiego_Oct2024_Jan2024_DA_p7","Arocha, Rudy",419.67999999999995,1.5,"PC 187, PC 4500, PC 664",Ongoing,2024-10-18,2025-06-12,10/2024 - 6/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p11,"Barrientos, Jorge",94.92,0.25,PC 4501.5,Rejected,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCN696/CS333764,SanDiego_April_July2025_DA_p12,"Beck, George",462.86,2.0,PC 4502(a),Closed,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p13,"Bell, Michael",93.83,0.25,PC 4501,Rejected,2025-04-10,2025-05-06,4/2025 - 5/2025,Violent Crime,Violent Crime
+BCN687/CS333753,SanDiego_April_July2025_DA_p14,"Bonevillie, Richard",391.34,1.75,"PC 4501.5, PC 4502(a)",Closed,2025-04-25,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO168/SCS334801,SanDiego_April_July2025_DA_p15,"Brown, Dexter",268.13,1.0,PC 4573,Closed,2025-04-15,2025-05-06,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p16,"Bryant, Darnell",94.92,0.25,"PC 182, PC 4573",Rejected,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p17,"Calvo, Rolando",94.92,0.25,PC 4573.6,Rejected,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO368/SCS335238,SanDiego_April_July2025_DA_p18,"Canady, John",356.65,1.5,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",Closed,2025-04-25,2025-05-12,4/2025 - 5/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SanDiego_April_July2025_DA_p19,"Cardwell, Jerry",93.83,0.25,"PC 4502, PC 4573.6",Rejected,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+SCD237678/ADB691,"SanDiego_April_July2025_DA_p20, SanDiego_Jan1_Apr30_DA_p7, SanDiego_Oct2024_Jan2024_DA_p13","Chavira, Robert",24084.760000000002,118.0,PC 211,Ongoing,2024-11-04,2025-07-03,11/2024 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p23,"Colin, Hector",94.92,0.25,"PC 187, PC 664",Rejected,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+SCE236551/MAI894,SanDiego_April_July2025_DA_p24,"Contreras, Ramon",16837.42,85.0,PC 187(a),Ongoing,2025-04-18,2025-07-11,4/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p28,"Cooley, Jerald",146.4,0.5,PC 4501,Rejected,2025-05-08,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
+SCD281028/AEM163,SanDiego_April_July2025_DA_p29,"Cordero, Juan",6920.03,37.0,"PC 286(c)(2)(a), PC 286(f), PC 289(d)",Ongoing,2025-04-04,2025-07-11,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SanDiego_April_July2025_DA_p30,"Cottrell, Michael",146.4,0.5,PC 4501,Rejected,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p31,"Diaz, Carlos",147.48,0.5,PC 4501.5,Rejected,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p32,"Evans, Craisean",94.92,0.25,"PC 187, PC 664",Rejected,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCO664/CS335955,SanDiego_April_July2025_DA_p33,"Fields, Coleman",258.96,1.0,PC 4573.6,Ongoing,2025-05-05,2025-07-02,5/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p34,"Fletcher, Wayne",94.92,0.25,PC 243.4,Rejected,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p35,"Fuller, Randy",94.92,0.25,PC 243.4,Rejected,2025-06-04,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO893/CS336402,"SanDiego_April_July2025_DA_p36, SanDiego_April_July2025_DA_p92","Garcia, Antonio, Smith, David",715.48,3.0,"PC 187, PC 664",Ongoing,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p37,"Gardner, Robert",146.4,0.5,PC 4573.6,Rejected,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p38,"Garibaldi, Leonardo",93.83,0.25,PC 4502,Rejected,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCO815/CS336251,SanDiego_April_July2025_DA_p39,"Garibaldi, Leonardo",252.61,1.0,PC 4501.5,Ongoing,2025-06-04,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p40,"George, Terry",146.4,0.5,PC 4573.6,Rejected,2025-05-15,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCO535/CS335623,SanDiego_April_July2025_DA_p41,"Guereque, Joseph",488.49,2.25,PC 4573.6,Ongoing,2025-04-09,2025-07-02,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p42,"Gutierrez, Eduardo",94.92,0.25,"PC 187, PC 664",Rejected,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p43,"Gutierrez, Ulises",252.61,1.0,PC 4501.5,Rejected,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p44,"Haigus, Kevin",93.83,0.25,PC 4573,Rejected,2025-05-08,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p45,"Harris, Byron",94.92,0.25,"PC 187, PC 664",Rejected,2025-06-24,2025-07-15,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p46,"Herrera, Gerson",94.92,0.25,PC 4502,Rejected,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p47,"Hill, Wayne",94.92,0.25,PC 4573.6,Rejected,2025-06-02,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p48,"Hix, Joseph",93.83,0.25,PC 4501,Rejected,2025-04-10,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p49,"Holler, Alan",94.92,0.25,PC 4501.5,Rejected,2025-06-26,2025-07-15,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p50,"Hudson, Vince",94.92,0.25,"PC 182, PC 4573",Rejected,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p51,"Imbach, Jason",392.65,2.0,PC 311.10,Closed,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p52,"Kennedy, Dean",392.65,2.0,PC 311.10,Closed,2025-06-06,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p53,"Kirkendoll, Trayvon",93.83,0.25,PC 4501.5,Rejected,2025-05-20,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p54,"Lawhead, James",93.83,0.25,PC 4502,Rejected,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p55,"Lenea, Michael",147.48,0.5,PC 4501.5,Rejected,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p56,"Limon, Matthew",94.92,0.25,HSC 11364,Rejected,2025-06-04,2025-07-14,6/2025 - 7/2025,Nonviolent Crime,Nonviolent Crime
+BCO530/CS335617,SanDiego_April_July2025_DA_p57,"Lopez, Carlos",277.15,1.25,"PC 187, PC 4500, PC 4502(a), PC 664",Ongoing,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,"Violent Crime, Institutional Crime"
+BCM943/CS331714,SanDiego_April_July2025_DA_p58,"Lopez, Miguel",1149.42,6.0,PC 4501(a),Ongoing,2025-04-25,2025-06-12,4/2025 - 6/2025,Violent Crime,Violent Crime
+BCO800/CS336212,SanDiego_April_July2025_DA_p59,"Lopez, Nick",203.21,0.75,PC 4532,Ongoing,2025-06-11,2025-07-02,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p60,"Lopez, Santiago",94.92,0.25,PC 4502,Rejected,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p61,"Malone, Deshawn",252.61,1.0,"PC 187, PC 664",Rejected,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p62,"Martin, Jose",146.4,0.5,PC 4573.6,Rejected,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+BCO890/CS336397,"SanDiego_April_July2025_DA_p63, SanDiego_April_July2025_DA_p76","Mermejo, Miguel, Rodarte, Paul",715.48,3.0,"PC 187, PC 664",Ongoing,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p64,"Miller, Thomas",94.92,0.25,"PC 187, PC 664",Rejected,2025-06-24,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCM785/SCS331367,SanDiego_April_July2025_DA_p65,"Miranda (Wilson), Kenneth",2498.0,12.5,PC 187(a),Ongoing,2025-06-13,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+BCO534/CS335621,SanDiego_April_July2025_DA_p66,"Morales, Pedro",698.74,3.25,PC 4573.6,Ongoing,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p67,"Morales, Pedro",146.4,0.5,PC 4573.6,Rejected,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p68,"Moreno, Jose",93.83,0.25,PC 4501.5,Rejected,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p69,"Munoz, Juan",93.83,0.25,PC 4502,Rejected,2025-05-05,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN685/CS333748,SanDiego_April_July2025_DA_p70,"Myatt, Brandon",475.54,2.0,"PC 187, PC 4501(a), PC 4501.5, PC 4502(a), PC 664",Ongoing,2025-04-11,2025-07-14,4/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SanDiego_April_July2025_DA_p71,"Ortiz, Edward",93.83,0.25,PC 4502,Rejected,2025-05-22,2025-06-12,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p72,"Parks, Patrick",146.4,0.5,PC 4501,Rejected,2025-05-22,2025-06-12,5/2025 - 6/2025,Violent Crime,Violent Crime
+BCO887/CS336393,SanDiego_April_July2025_DA_p73,"Pittman, Damar",252.61,1.0,PC 4501.5,Ongoing,2025-06-24,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCO538/CS335626,SanDiego_April_July2025_DA_p74,"Price, Antonio",488.49,2.25,PC 4502(a),Ongoing,2025-04-09,2025-07-14,4/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p75,"Rios, James",93.83,0.25,PC 4502,Rejected,2025-05-05,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p77,"Rodriguez, Arturo",147.48,0.5,"PC 4501.5, PC 4502",Rejected,2025-06-05,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p78,"Rogers, Philip",93.83,0.25,PC 4573,Rejected,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p79,"Rountree, Charles",93.83,0.25,"PC 4502, PC 4573.6",Rejected,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p80,"Royal, Freddie",147.48,0.5,PC 4501.5,Rejected,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p81,"Sanchez, Hilario",146.4,0.5,PC 4573.6,Rejected,2025-04-10,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p82,"Santana, Andres",94.92,0.25,PC 4501.5,Rejected,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p83,"Santoyo, Eddie",153.83,0.5,PC 4501.5,Rejected,2025-06-27,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p84,"Saucedo, David",147.48,0.5,PC 4501.5,Rejected,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p85,"Savoy Jr., Frank",147.48,0.5,PC 4501.5,Rejected,2025-06-02,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+BCN552/SCS333428,"SanDiego_April_July2025_DA_p86, SanDiego_Jan1_Apr30_DA_p28","Segovia, Marvin",450.23,1.75,PC 4573.6,Closed | Ongoing,2025-03-04,2025-05-12,3/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p87,"Selesnick, Dale",147.48,0.5,PC 4501.5,Rejected,2025-06-26,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p88,"Sharkey, Andrew",251.52,1.0,PC 4502,Rejected,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p89,"Sherrors, Ronnie",252.61,1.0,"PC 187, PC 664",Rejected,2025-06-25,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p90,"Shewach, Jason",146.4,0.5,PC 4573,Rejected,2025-05-15,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p91,"Shipp, Damonte",93.83,0.25,PC 4573,Rejected,2025-05-08,2025-06-13,5/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN695/CS333763,SanDiego_April_July2025_DA_p93,"Stribling, Kevin",356.65,1.5,"PC 243.9, PC 4501.5, PC 4502, PC 69",Ongoing,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+BCN686/CS333750,SanDiego_April_July2025_DA_p94,"Swink, Anthony",356.65,1.5,PC 4501.5,Ongoing,2025-04-25,2025-06-13,4/2025 - 6/2025,Institutional Crime,Institutional Crime
+SCD113815/HC25943,"SanDiego_April_July2025_DA_p95, SanDiego_Jan1_Apr30_DA_p30","Taylor, Brandon",37964.21,16.0,PC 187(a),Ongoing,2025-01-08,2025-07-11,1/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_April_July2025_DA_p100,"Unique, Tarryn",146.4,0.5,PC 4573.6,Rejected,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p101,"Valenzuela, Santos",146.4,0.5,PC 314,Rejected,2025-05-05,2025-06-13,5/2025 - 6/2025,Nonviolent Crime,Nonviolent Crime
+BCO592/CS335748,SanDiego_April_July2025_DA_p102,"Vargas, Michael",567.99,2.5,PC 4501.5,Closed,2025-05-06,2025-07-14,5/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p103,"Velasquez, Joseph",147.48,0.5,PC 4501.5,Rejected,2025-06-25,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p104,"Velasquez, Ricardo",94.92,0.25,PC 4573.6,Rejected,2025-06-04,2025-07-14,6/2025 - 7/2025,Institutional Crime,Institutional Crime
+,SanDiego_April_July2025_DA_p105,"White, Miguel",146.4,0.5,PC 4573.6,Rejected,2025-04-09,2025-05-12,4/2025 - 5/2025,Institutional Crime,Institutional Crime
+BCN554/CS333430,"SanDiego_April_July2025_DA_p106, SanDiego_Jan1_Apr30_DA_p43","Wynn, Samuel",819.25,3.5,"PC 4501(b), PC 4501.5, PC 4573.6",Ongoing,2025-03-26,2025-07-14,3/2025 - 7/2025,Violent Crime,"Violent Crime, Institutional Crime"
+,SanDiego_April_July2025_DA_p107,"Wysinger, Tyshawn",146.4,0.5,PC 4501,Rejected,2025-04-09,2025-05-12,4/2025 - 5/2025,Violent Crime,Violent Crime
+BCO891/CS336400,SanDiego_April_July2025_DA_p108,"Yates, Victorious",252.61,1.0,"PC 187, PC 664",Ongoing,2025-06-26,2025-07-14,6/2025 - 7/2025,Violent Crime,Violent Crime
+,SanDiego_Jan1_Apr30_DA_p3,"Avalos, Omar",146.15,0.5,PC 4573.6,Rejected,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p4,"Bailey, Tremaine",132.48,0.5,PC 4502,Rejected,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p5,"Canady, John",146.15,0.5,PC 4573.6,Ongoing,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p6,"Cappasola, Kalyn",146.15,0.5,PC 4573.6,Rejected,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p9,"Cutrer, Darrell",93.58,0.25,PC 4573.6,Rejected,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p10,"Dyer, Jason",93.58,0.25,PC 4573.6,Rejected,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p11,"England, Dominique",146.15,0.5,PC 4573.6,Rejected,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p12,"Frias, Andres",132.48,0.5,PC 4573.6,Rejected,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p13,"Hines, Gary",146.15,0.5,PC 4573.6,Rejected,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p14,"Lopez, Carlos",251.27,1.0,PC 4573.6,Ongoing,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p15,"Mack, Shawn",146.15,0.5,PC 4573.6,Rejected,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p16,"McCall, Terrell",132.48,0.5,PC 4501.5,Rejected,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p17,"Mendoza, Horatio",146.15,0.5,PC 4573.6,Rejected,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p18,"Mitchell, Eric",146.15,0.5,PC 4573.6,Rejected,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p19,"Montgomery, Daniel",146.15,0.5,PC 4573.6,Rejected,2025-03-25,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p20,"Moore, Marcus",132.48,0.5,PC 4501.5,Rejected,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p21,"Mora, Ruben",132.48,0.5,PC 4502,Issued,2025-01-14,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p22,"Nelson, Armon",146.15,0.5,PC 4573.6,Rejected,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p23,"Nguyen, Linh",146.15,0.5,PC 4573.6,Rejected,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p24,"Perez, Oscar",146.15,0.5,PC 4573.6,Rejected,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p25,"Porter, Ryan",146.15,0.5,PC 4573.6,Rejected,2025-03-03,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p26,"Salazar, Luis",93.58,0.25,PC 4573.6,Rejected,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+SCE364279/MBN142,SanDiego_Jan1_Apr30_DA_p27,"Schaper, Oliver",531.45,2.0,PC 288(a),Ongoing,2025-01-22,2025-02-21,1/2025 - 2/2025,Violent Crime,Violent Crime
+,SanDiego_Jan1_Apr30_DA_p29,"Smith, James Jr.",93.58,0.25,PC 4573.6,Rejected,2025-03-18,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p36,"Taylor, Terry",223.93,1.0,PC 4501.5,Rejected,2025-01-13,2025-02-11,1/2025 - 2/2025,Institutional Crime,Institutional Crime
+SCD237822/ADB836,SanDiego_Jan1_Apr30_DA_p37,"Van Otten, Troy",4329.82,22.5,PC 211,Ongoing,2025-01-02,2025-04-21,1/2025 - 4/2025,Violent Crime,Violent Crime
+,SanDiego_Jan1_Apr30_DA_p40,"Vernon, Demetrius",146.15,0.5,PC 4573.6,Rejected,2025-03-26,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p41,"Walker, Dwon",146.15,0.5,PC 4573.6,Rejected,2025-03-24,2025-04-11,3/2025 - 4/2025,Institutional Crime,Institutional Crime
+,SanDiego_Jan1_Apr30_DA_p42,"Walker, Eddie",132.48,0.5,PC 314,Rejected,2025-01-14,2025-02-11,1/2025 - 2/2025,Nonviolent Crime,Nonviolent Crime
+SCS332768 / BCN300,"SanDiego_Oct2024_Jan2024_DA_p4, SanDiego_Oct2024_Jan2024_DA_p12","Almond, Tristan, Castro, Mario",579.08,2.5,PC 4573,Ongoing,2024-10-08,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS330305 / BCM496,"SanDiego_Oct2024_Jan2024_DA_p5, SanDiego_Oct2024_Jan2024_DA_p16","Alonzo, Jerry, Guzman, Joseph",959.46,5.5,"PC 187, PC 664",Ongoing | Open,2024-10-07,2025-01-28,10/2024 - 1/2025,Violent Crime,Violent Crime
+CS332921 / BCN368,SanDiego_Oct2024_Jan2024_DA_p6,"Arevelo, Jason",229.66,1.0,PC 4501.5,Ongoing,2024-10-28,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+CS327137 / BCL413,SanDiego_Oct2024_Jan2024_DA_p8,"Arroyo, Ruben",467.44,2.5,PC 4502,Ongoing,2024-10-17,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS327133 / BCL411,SanDiego_Oct2024_Jan2024_DA_p9,"Ayers, Anthony",117.16,0.5,PC 4501,Ongoing,2024-12-06,2025-01-24,12/2024 - 1/2025,Violent Crime,Violent Crime
+SCS332769 / BCN301,SanDiego_Oct2024_Jan2024_DA_p10,"Barrientos, Itzel",474.89,2.5,PC 4573,Ongoing,2024-11-18,2025-01-24,11/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS330630 / BCM567,SanDiego_Oct2024_Jan2024_DA_p11,"Barrera, Nelson",1552.65,9.0,PC 664,Ongoing,2024-10-21,2025-01-24,10/2024 - 1/2025,,
+CS331111/BCM695,SanDiego_Oct2024_Jan2024_DA_p14,"Colburn, Christopher",110.79,0.5,PC 4573,Closed - 10/17/2024,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS327138 / BCL414,SanDiego_Oct2024_Jan2024_DA_p15,"Damiano, Derek",3877.83,24.0,PC 311.11(a),Ongoing,2024-10-17,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+CS332100 / BCN087,SanDiego_Oct2024_Jan2024_DA_p17,"Hawkins, Stephen",548.93,3.0,PC 4573,Ongoing,2024-10-16,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS332767 / BCN299,SanDiego_Oct2024_Jan2024_DA_p18,"Howard, Domingo",237.11,1.0,PC 4502(a),Open,2024-10-08,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS331544 / BCM867,SanDiego_Oct2024_Jan2024_DA_p19,"Legarda, Elden",820.8,4.5,PC 4573,Ongoing,2024-10-01,2025-01-24,10/2024 - 1/2025,Institutional Crime,Institutional Crime
+SCS333108 / BCN439,SanDiego_Oct2024_Jan2024_DA_p20,"Mezareyes, Adrian",287.37,1.5,PC 4502(a),Closed - 12/17/2024,2024-10-28,2025-01-28,10/2024 - 1/2025,Institutional Crime,Institutional Crime

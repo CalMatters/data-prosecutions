@@ -38,6 +38,8 @@ Note:
   state-prison populations. 
 - PC4750 amounts are the sum of reimbursement claims (for counties which provided PC4750 data) or revenue attributed to PC4750 from DA Offices in budget planning.
   - PC4750 Reimbursement Data was provided for: Amador; Madera; Monterey; Marin; San Bernardino; and San Diego Counties. 
+  - San Diego claims come from the State Controller's (SCO) copies of the DA's Form 1A claims, whose case numbers are unredacted; forms sharing a DA or court case number are grouped as one case. In `03b` (median cost by case type), Amador's "prosecution declined" cases and San Diego's "Rejected" referrals are both kept (`EXCLUDE_DECLINED_REFERRALS` in `03b_cost_per_case_type.py` drops both). Case counts, `03a` and `03c` drop Amador's declined cases but keep San Diego's rejected referrals (`EXCLUDE_SAN_DIEGO_REJECTED` in `01a_charges_pp.py` drops them).
+- `01a`, `02c`, `03a` and `03c` use the WBC case files (`data_penalcases/WBC`): every case open for part of FY24-25, with forms that cross a FY boundary counted in full. `03b` uses the FY files: only forms entirely within FY24-25.
   - PC4750 Revenue was attributable in DA Budget Proposals for: Tuolumne; Imperial; and Fresno counties. 
 
 ## Budget Reference

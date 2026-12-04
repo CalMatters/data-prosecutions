@@ -178,9 +178,13 @@ def same_batch_duplicate_mask(frame):
 # ----------------------- END AMADOR FORM 1B RECONCILIATION -------------------------
 
 
-# Amador manual case number fixes live in the Amador step-02 script; read the
+# Manual case number fixes live in each county's step-02 script; read the
 # literal table without executing that script (it imports this module).
 AMADOR_MANUAL_FIXES_PATH = Path(__file__).with_name("02_02_clean_penal_cases_Amador.py")
+MANUAL_FIXES_PATHS = {
+    "amador": AMADOR_MANUAL_FIXES_PATH,
+    "san diego": Path(__file__).with_name("02_02_clean_penal_cases_SanDiego.py"),
+}
 
 
 def amador_manual_case_fixes(path=AMADOR_MANUAL_FIXES_PATH):
@@ -211,6 +215,54 @@ def apply_manual_case_fixes(frame, fixes):
                 raise ValueError(f"Manual fix column not in claims: {column}")
             frame.loc[rows, column] = value
     return frame
+
+
+# ---------------------------------------------------------------------------
+# SAN DIEGO CASE GROUPING (added 2026-12-04, SCO copies with unredacted numbers)
+# A San Diego case number pairs a DA case number (three letters + three digits,
+# e.g. BCK789) with a court number (e.g. CS325406 / SCS325406), in either order
+# and with varying "/" spacing, so one case's forms arrive under several strings.
+# Forms are one case when they share the same number string (whitespace
+# ignored), a DA case number, or a court number (a "C" court prefix is read as
+# "SC": CS325406 = SCS325406). As with exact strings, co-defendants on one DA
+# case (or one seven-digit referral number, e.g. 1729242) form one case row.
+# Source entry errors are corrected first (MANUAL_CASE_NUMBER_FIXES in
+# 02_02_clean_penal_cases_SanDiego.py), e.g. a form carrying another
+# defendant's court number.
+# ---------------------------------------------------------------------------
+CASE_GROUPING_COUNTIES = {"san diego"}
+SAN_DIEGO_DA_NUMBER = re.compile(r"[A-Z]{3}\d{3}")
+SAN_DIEGO_COURT_NUMBER = re.compile(r"S?C[A-Z]\d{6}")
+
+
+def san_diego_case_groups(numbers):
+    """Return one group label per form (the group's first number); missing stays NA."""
+    parent = {}
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    first = {}
+    for i, number in enumerate(numbers):
+        if pd.isna(number):
+            continue
+        parent[i] = i
+        compact = re.sub(r"\s+", "", str(number)).upper()
+        keys = [("string", compact)]
+        for part in compact.split("/"):
+            if SAN_DIEGO_DA_NUMBER.fullmatch(part):
+                keys.append(("da", part))
+            elif SAN_DIEGO_COURT_NUMBER.fullmatch(part):
+                keys.append(("court", part if part.startswith("S") else "S" + part))
+        for key in keys:
+            if key in first:
+                parent[find(i)] = find(first[key])
+            else:
+                first[key] = i
+    return [pd.NA if i not in parent else numbers[find(i)] for i in range(len(numbers))]
 
 
 def unique_join(values, separator=", "):
@@ -439,9 +491,9 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_
         text = x[col].astype("string").str.strip().replace("", pd.NA)
         text = text.str.replace(r"[$,]", "", regex=True).str.replace(r"^\((.*)\)$", r"-\1", regex=True)
         x[col] = pd.to_numeric(text, errors="raise")
-    # AMADOR MANUAL CASE NUMBER FIXES (table in 02_02_clean_penal_cases_Amador.py).
-    if county.strip().casefold() == "amador":
-        x = apply_manual_case_fixes(x, amador_manual_case_fixes())
+    # MANUAL CASE NUMBER FIXES (tables in 02_02_clean_penal_cases_<County>.py).
+    if county.strip().casefold() in MANUAL_FIXES_PATHS:
+        x = apply_manual_case_fixes(x, amador_manual_case_fixes(MANUAL_FIXES_PATHS[county.strip().casefold()]))
     # AMADOR/MADERA CASE NUMBER NORMALIZATION: must run before duplicate detection.
     if county.strip().casefold() in NORMALIZED_CASE_NUMBER_COUNTIES:
         clean_punctuation = county.strip().casefold() in PUNCTUATION_CLEANED_COUNTIES
@@ -468,9 +520,13 @@ def clean_cases(frame, lookup, county=None, *, keep_investigation=True, include_
     x["date_review_required"] = x["_start"].isna() | x["_end"].isna() | x["_end"].lt(x["_start"])
     x["county_case_number"] = x["county_case_number"].astype("string").str.strip().replace("", pd.NA)
     x["generated_case_id"] = x["county_case_number"].isna()
+    case_key = x["county_case_number"]
+    # SAN DIEGO CASE GROUPING: shared DA or court number (see above).
+    if county.strip().casefold() in CASE_GROUPING_COUNTIES:
+        case_key = pd.Series(san_diego_case_groups(list(x["county_case_number"])), index=x.index)
     x["_group"] = [
         ("missing", i) if pd.isna(case) else ("case", case)
-        for i, case in zip(x.index, x["county_case_number"])
+        for i, case in zip(x.index, case_key)
     ]
     if not keep_investigation:
         mask = x["criminal_charge_code"].astype("string").str.fullmatch(
