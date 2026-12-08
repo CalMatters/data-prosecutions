@@ -172,7 +172,7 @@ python -m pip install -r requirements.txt
 
 ## Examples of Use
 
-Provided scripts and datasets are used in [TKTK Prosecution for Profit Link], published December 2026.
+Provided scripts and datasets are used in [ ‘We’re never gonna go home:’ How prosecuting prisoners became a moneymaker for California DAs ](https://calmatters.org/investigation/2026/12/california-prison-prosecutions/) and [ 9 takeaways from our investigation into prison prosecutions ](https://calmatters.org/investigation/2026/12/takeaways-prison-prosecutions/), published December 7, 2026.
 
 ## Data Use
 
